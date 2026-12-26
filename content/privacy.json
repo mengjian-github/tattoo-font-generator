@@ -49,6 +49,11 @@
       "id": "choices",
       "title": "Your choices and browser controls",
       "body": "You can use the lettering workbench without creating an account. Browser settings let you block or clear site storage, though blocking it stops locally saved favorites from persisting. See the [Cookie and storage policy](/cookies/) for details on local storage, and use the form on the [support page](/support/) to make a privacy or deletion request about a message you sent."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

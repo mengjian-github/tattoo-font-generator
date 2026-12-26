@@ -1,3 +1,5 @@
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -196,12 +198,89 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// ---------------------------------------------------------------------------
+// This site's own API (the Worker is run-first, so /api/* never reaches ASSETS).
+//   POST /api/contact          — contact form messages, stored in D1
+//   GET  /api/pay/status       — this site sells nothing (owner decision:
+//                                free tool only), so the status answers
+//                                ready:false and checkout stays disabled
+//   /api/auth/*                — unified Google sign-in via the platform kit
+//                                (lib/shipsite-auth.mjs) when its broker pair
+//                                is bound; honest fallbacks when it is not
+// ---------------------------------------------------------------------------
+function apiJson(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+}
+
+async function storeContactMessage(request, env) {
+  let payload;
+  try { payload = await request.json(); } catch { return apiJson({ ok: false, error: "invalid_json" }, 400); }
+  const email = typeof payload?.email === "string" ? payload.email.trim() : "";
+  const message = typeof payload?.message === "string" ? payload.message.trim() : "";
+  const subject = typeof payload?.subject === "string" ? payload.subject.trim().slice(0, 200) : "";
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return apiJson({ ok: false, error: "email_required" }, 400);
+  if (!message || message.length < 2) return apiJson({ ok: false, error: "message_required" }, 400);
+  if (message.length > 10000) return apiJson({ ok: false, error: "message_too_long" }, 413);
+  const db = env.DB;
+  if (!db) return apiJson({ ok: false, error: "storage_unavailable" }, 503);
+  const table = String(env.SHIPSITE_CONTACT_TABLE ?? "shipsite_contact_messages");
+  const idBytes = crypto.getRandomValues(new Uint8Array(8));
+  const id = "msg_" + Array.from(idBytes).map((b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    await db.prepare(
+      `INSERT INTO ${table} (id, path, payload, created_at) VALUES (?, ?, ?, ?)`
+    ).bind(id, new URL(request.url).pathname, JSON.stringify({ email, message, subject }), new Date().toISOString()).run();
+  } catch {
+    return apiJson({ ok: false, error: "storage_unavailable" }, 503);
+  }
+  return apiJson({ ok: true, stored: true, id }, 200);
+}
+
+async function handleApi(request, env) {
+  let pathname = "/";
+  try { pathname = new URL(request.url).pathname.replace(/\/+$/, "") || "/"; } catch { /* keep "/" */ }
+  const auth = await handleShipsiteAuth(request, env);
+  if (auth) return auth;
+  // Sign-in not configured yet (broker pair unbound): the account area stays
+  // honest — no session, no sign-in — and nothing here throws.
+  if (pathname === "/api/auth/config") return apiJson({ ready: false, reason: "sign_in_not_configured" }, 200);
+  if (pathname === "/api/auth/me") return apiJson({ signedIn: false }, 200);
+  if (pathname === "/api/auth/logout") return apiJson({ ok: true }, 200);
+  // The site sells nothing (owner decision, 2026-12-26: free tool only), so no
+  // keys are bound and checkout must never start.
+  if (pathname === "/api/pay/status") {
+    return apiJson({ ready: false, mode: "setup", keysBound: false, project: env.SHIPSITE_PROJECT_ID ?? null, products: [] }, 200);
+  }
+  if (pathname === "/api/contact" && request.method === "POST") return storeContactMessage(request, env);
+  if (pathname === "/api/_site/contact" && request.method === "POST") return storeContactMessage(request, env);
+  if (pathname === "/api/support-message" && request.method === "POST") return storeContactMessage(request, env);
+  return apiJson({ error: "not_found" }, 404);
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    let pathname = "/";
+    try { pathname = new URL(request.url).pathname; } catch { /* fall through to assets */ }
+    if (pathname === "/api" || pathname.startsWith("/api/")) {
+      const apiResponse = await handleApi(request, env);
+      const apiHeaders = new Headers(apiResponse.headers);
+      const previewApi = env.SHIPSITE_ENVIRONMENT === "preview";
+      apiHeaders.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-ancestors ${previewApi ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
+      apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+      apiHeaders.set("X-Content-Type-Options", "nosniff");
+      if (!previewApi) apiHeaders.set("X-Frame-Options", "DENY");
+      apiHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
+      apiHeaders.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
+      if (previewApi) apiHeaders.set("X-Robots-Tag", "noindex, nofollow");
+      return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
