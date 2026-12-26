@@ -1,0 +1,67 @@
+{
+  "title": "Tattoo Font Generator Privacy – Local Lettering & Text",
+  "description": "How Tattoo Font Generator handles lettering, local favorites, exported files, contact messages and browser storage.",
+  "h1": "Privacy",
+  "heroText": "Tattoo Font Generator processes your lettering locally in your browser. Your names, quotes, dates and exported artwork are not uploaded to a lettering server or sent to a paid generation service.",
+  "ctas": [
+    {
+      "label": "Use the private lettering tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "lettering-data",
+      "title": "Your lettering stays on your device",
+      "body": "Text entered into the workbench is rendered on your device, and exported PNG, SVG and PDF files are produced there for you to save.",
+      "items": [
+        {
+          "title": "Local favorites",
+          "body": "Favorites and interface preferences are kept in your own browser storage so you can find them again on the same browser and device."
+        },
+        {
+          "title": "Clearing local data",
+          "body": "Removing this site's stored data in your browser deletes locally saved favorites and preferences. That deletion cannot be undone by the site because no copy is kept on a server."
+        },
+        {
+          "title": "Print and sharing",
+          "body": "Once you save or print a file, its handling is controlled by your device, printer or the person you share it with."
+        }
+      ]
+    },
+    {
+      "id": "contact-data",
+      "title": "When you send a message",
+      "body": "If you write through the [contact form](/contact/) or the support form, the details you submit are kept so the site owner can read and answer your request.",
+      "items": [
+        {
+          "title": "What a message contains",
+          "body": "Only the message text and contact or reply details you choose to provide are needed; avoid sending identity documents or sensitive personal records."
+        },
+        {
+          "title": "Why it is kept",
+          "body": "Message details are used to investigate the reported problem, respond to you and keep a record of the request until it is resolved and no longer needed."
+        }
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "Your choices and browser controls",
+      "body": "You can use the lettering workbench without creating an account. Browser settings let you block or clear site storage, though blocking it stops locally saved favorites from persisting. See the [Cookie and storage policy](/cookies/) for details on local storage, and use the form on the [support page](/support/) to make a privacy or deletion request about a message you sent."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy",
+    "author": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    }
+  }
+}

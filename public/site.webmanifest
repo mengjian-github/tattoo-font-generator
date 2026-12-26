@@ -1,0 +1,16 @@
+{
+  "name": "Tattoo Font Generator",
+  "short_name": "Tattoo Font Generator",
+  "description": "Type a name, quote or date once and compare script, blackletter, serif and bold tattoo fonts side by side. Export PNG, SVG or a print-ready PDF.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#efa71c",
+  "theme_color": "#efa71c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

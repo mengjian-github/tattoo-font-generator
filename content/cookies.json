@@ -1,0 +1,67 @@
+{
+  "title": "Tattoo Font Generator Cookies – Storage & Local Favorites",
+  "description": "How Tattoo Font Generator uses browser storage for local favorites and preferences, and how to clear or block it.",
+  "h1": "Cookies",
+  "heroText": "Tattoo Font Generator uses browser storage on your device to remember local choices such as saved favorites and lettering preferences. Your lettering work is not stored on a remote account because the tool does not require one.",
+  "ctas": [
+    {
+      "label": "Return to the workbench",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "storage-types",
+      "title": "Cookies and local storage",
+      "body": "Cookies are small records a website can ask a browser to keep and return with requests, while local storage keeps key-and-value data inside that browser.",
+      "items": [
+        {
+          "title": "What local storage remembers",
+          "body": "Saved favorites and workbench preferences stay on the browser and device where you made them, helping you resume your comparison without signing in."
+        },
+        {
+          "title": "What storage is not for",
+          "body": "Your entered names, quotes and dates are not uploaded for storage, and locally saved favorites are not a public profile or a shared gallery."
+        }
+      ]
+    },
+    {
+      "id": "manage-storage",
+      "title": "Clearing or blocking storage",
+      "body": "You can clear this site's data in your browser's privacy or site-settings menu at any time.",
+      "steps": [
+        {
+          "title": "Open site settings",
+          "body": "While viewing this site, open your browser's site-information or privacy controls and find the stored-data entry for this domain."
+        },
+        {
+          "title": "Clear stored data",
+          "body": "Choose clear or delete for this site only. Reloading the workbench afterwards starts with empty local favorites and default preferences."
+        },
+        {
+          "title": "Block future storage",
+          "body": "If you block local storage for the site, the lettering tool can still render and export, but favorites and preferences may not survive a reload."
+        }
+      ]
+    },
+    {
+      "id": "related-policies",
+      "title": "Related policies",
+      "body": "For the wider rules on local lettering and contact messages, read the [privacy policy](/privacy/). If cleared storage causes behaviour you did not expect, note your browser version when writing through the [support form](/support/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies",
+    "author": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    }
+  }
+}

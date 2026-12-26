@@ -1,0 +1,1293 @@
+{
+  "title": "Tattoo Font Generator",
+  "description": "Type a name, quote or date once and compare script, blackletter, serif and bold tattoo fonts side by side. Export PNG, SVG or a print-ready PDF.",
+  "brandName": "Tattoo Font Generator",
+  "domain": "tattoo-font-generator.net",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Tattoo Font Generator – Compare 4 Styles, Export PNG, SVG, PDF",
+    "description": "Tattoo Font Generator is a free browser workbench to compare four real lettering styles side by side and export transparent PNG, path SVG or sized PDF files.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "04dcf6ac7bccb7112c80f08213586ecc6611109317f37521d9828b551ad1fa0a",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:aece9373feac14044c59ca713da8c61d4f99b87b411a9b51d36b9436eb779e7e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/support/",
+    "contentKey": "support",
+    "title": "Tattoo Font Generator Support – Lettering & Export Help",
+    "description": "Get help with lettering styles, missing characters, sizing, mirrored layouts and file exports in Tattoo Font Generator, or send a support message.",
+    "index": true,
+    "canonical": "/support/",
+    "navLabel": "Support",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/support/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "6a5b3e12718c1daa55b06b03c03e71628b674c2b020401d4d65567f9b6a079af",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:13597210f0757baa7079e19e6933bd8ccc97593fb5820522509981a422fc5148",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Tattoo Font Generator Privacy – Local Lettering & Text",
+    "description": "How Tattoo Font Generator handles lettering, local favorites, exported files, contact messages and browser storage.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d7747a0ac82dbbafd9418258cb8aea9c447f6df5f6f6469c3092b2e4258e202e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8c5ec39282174269a7d425aa9b1ae1a93e158d4275bb5cd8dc35d4c7bad81893",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Tattoo Font Generator Terms – Free Tool & Lettering Use",
+    "description": "Terms for using Tattoo Font Generator, including acceptable use, font licensing, exported artwork and tattoo artist review.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a1e663cc6c8235779f9ca73e36ce93e362da68a3b94ac8ed73c53b0ed96a97b0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5d98cd41aa183325fd66f3f1e96c708b87342ff9123594455044a6ab2e3ad9dc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Tattoo Font Generator Contact – Questions and Feedback",
+    "description": "Contact Tattoo Font Generator with feedback, privacy requests or site questions using the message form on this page.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Tattoo Font Generator Contact – Questions and Feedback",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "09c71d6520f10ac0a89e9d8d1eaebf3eb8970b2f66c5955f9dd842e49d16ab6b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:a2b39176115be9104469bd4f49482ebe3e0a5475e6e8569e21b6685802158580",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Tattoo Font Generator Cookies – Storage & Local Favorites",
+    "description": "How Tattoo Font Generator uses browser storage for local favorites and preferences, and how to clear or block it.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Tattoo Font Generator Cookies – Storage & Local Favorites",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "240198de5b15fbbfc11693f26ac70afeaae2768de4fd5b5540f896a0206d5b76",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:67e24d5450d10796a81bd1690cbf97c8982dc2a19542812e184abaac7f0bc887",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Support",
+    "href": "/support/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#efa71c",
+  "surface": "#ffffff",
+  "text": "#14110c",
+  "accent": "#14110c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "One committed ochre field carries the header and the first s",
+  "navigationModel": "Conventional single row: square ink mark and Gloock wordmark",
+  "heroComposition": "Ochre field; one compact Gloock line at the left content edg",
+  "radiusFamily": "Workbench and cards 14px, specimen panels and inputs 10px, c",
+  "buttonGeometry": "One filled ink #14110C primary 52px tall with a white 600 la",
+  "surfaceTreatment": "Flat colour steps only: ochre field #EFA71C, white workbench",
+  "backgroundTexture": "No paper grain, halftone, grid or gradient. The one repeated",
+  "dataDisplay": "Specimen panels hold the lettering with its style name and w",
+  "iconLanguage": "20px grid, 2px rounded-stroke icons used only for function (",
+  "sectionSequence": [
+    "hero-and-workbench",
+    "lettering-styles",
+    "names-and-quotes",
+    "date-layouts",
+    "how-it-works",
+    "export-formats",
+    "scale-and-mirror",
+    "glyphs-and-licenses",
+    "privacy-and-independence",
+    "artist-handoff",
+    "faq",
+    "ready-to-try"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "specimens settle in with a 320ms opacity and 6px rise when t",
+    "the calibration ticks draw on left to right in 300ms when a",
+    "pressed buttons deepen one ink step with no lift"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 400,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#efa71c",
+    "surface": "#ffffff",
+    "text": "#14110c",
+    "accent": "#14110c",
+    "secondary": "#140c0c",
+    "gradient": {
+      "angle": 165,
+      "from": "#d5951a",
+      "to": "#ad7a17"
+    },
+    "font": "Onest, system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "headingFont": "Gloock, Georgia, 'Times New Roman', serif"
+  },
+  "variantDefaults": {
+    "hero": "One compact Gloock line at the content's left edge on ochre,",
+    "tool": "One white workbench card across the content width (#FFFFFF,",
+    "input": "White fill, 2px #14110C border, 10px radius, 50px tall, 17px",
+    "select": "Same family as the text field, appearance:none with a code-d",
+    "slider": "6px track #E7D9AE, ink fill, 22px white thumb with 2px ink b",
+    "primary": "52px filled #14110C, white 600 label, 10px radius; hover #2B",
+    "secondary": "46px white fill, 2px #14110C border, ink 600 label, 10px rad",
+    "status": "One live role=status sentence at the workbench's foot: names",
+    "cards": "Unframed definition rows on the ochre field: Gloock 20px hea",
+    "table": "Only a 2px ink rule under the header, even rows on #F7F2E5,",
+    "faq": "Single column, question above answer as a native disclosure,",
+    "form": "One white card: fields of one family with 2px ink borders, a"
+  },
+  "aestheticDirection": "flash sheet proof",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.25
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.15,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Four lettering styles, measured on paper.",
+    "lede": "Type a name, quote or date once and see four real lettering styles side by side, ready to export at a measured width."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "tool",
+        "emphasis": "lead",
+        "capability": "tattoo-lettering-workbench"
+      },
+      {
+        "type": "stack",
+        "variant": "ochre flash-sheet field running unbroken from the header thr",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "one compact Gloock line at the left content edge on ochre, i",
+            "emphasis": "lead"
+          },
+          {
+            "type": "statusStrip",
+            "variant": "one live sentence at the workbench's bottom edge; errors tur",
+            "label": "One live role=status line flush at the workbench foot naming font load, render,",
+            "emphasis": "quiet"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "variant": "paired explanation band: each pair answers the question aske",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows: Gloock 20px heading above one sent",
+                "source": "lettering-styles"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows, quieter column",
+                "source": "names-and-quotes"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows",
+                "source": "date-layouts"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "five numbered beats, plain numerals at text size, heading ab",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "variant": "three columns; one 2px ink rule under the header, even rows",
+        "source": "export-formats",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows; the calibration tick motif repeate",
+                "source": "scale-and-mirror"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows",
+                "source": "glyphs-and-licenses"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows",
+                "source": "privacy-and-independence"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "unframed definition rows",
+                "source": "artist-handoff"
+              },
+              {
+                "type": "media",
+                "variant": "column-width editorial figure under the rows, caption beneat",
+                "source": "artist-handoff"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "variant": "single column, question above answer, Gloock 20px question,",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "ink closing band across the content width with one underline",
+        "source": "ready-to-try"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/support/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre title band",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "inner page title 'Support' in Gloock on the ochre band with",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "quiet aside on the ochre field, measure-limited, heading abo",
+                  "source": "limits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows: Gloock 20px heading above one sent",
+                  "source": "lettering-help"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "export-help"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre title band",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "inner page title 'Contact' in Gloock on the ochre band with",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows beside the form",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "variant": "quiet band",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "measure-limited column, heading above one paragraph",
+              "source": "reply-and-limits"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre title band",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "inner page title 'Privacy' in Gloock on the ochre band with",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "lettering-data"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows, quieter column",
+                  "source": "contact-data"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "measure-limited column centred in the container, heading abo",
+          "source": "choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre title band",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "inner page title 'Terms of Service' in Gloock on the ochre b",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "permitted-use"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "fonts-exports"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "measure-limited column centred in the container, heading abo",
+          "source": "no-advice"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre title band",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "inner page title 'Cookies' in Gloock on the ochre band with",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "storage-types"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "three numbered beats, plain numerals at text size",
+                  "source": "manage-storage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "measure-limited column centred in the container, heading abo",
+          "source": "related-policies"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "tattoo-lettering-workbench"
+        },
+        {
+          "type": "stack",
+          "variant": "ochre flash-sheet field running unbroken from the header thr",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "one compact Gloock line at the left content edge on ochre, i",
+              "emphasis": "lead"
+            },
+            {
+              "type": "statusStrip",
+              "variant": "one live sentence at the workbench's bottom edge; errors tur",
+              "label": "One live role=status line flush at the workbench foot naming font load, render,",
+              "emphasis": "quiet"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "variant": "paired explanation band: each pair answers the question aske",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows: Gloock 20px heading above one sent",
+                  "source": "lettering-styles"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows, quieter column",
+                  "source": "names-and-quotes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "date-layouts"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "five numbered beats, plain numerals at text size, heading ab",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "three columns; one 2px ink rule under the header, even rows",
+          "source": "export-formats",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows; the calibration tick motif repeate",
+                  "source": "scale-and-mirror"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "glyphs-and-licenses"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "privacy-and-independence"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "unframed definition rows",
+                  "source": "artist-handoff"
+                },
+                {
+                  "type": "media",
+                  "variant": "column-width editorial figure under the rows, caption beneat",
+                  "source": "artist-handoff"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "single column, question above answer, Gloock 20px question,",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "ink closing band across the content width with one underline",
+          "source": "ready-to-try"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "support-message",
+    "title": "Support and contact message",
+    "summary": "Tidies the visitor's message text in the browser (trim, collapse whitespace) so an empty or ragged message is caught before sending, and drives the live status line of the message form on /support/ and /contact/.",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim",
+        "collapse-whitespace"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Nothing leaves the browser until Send is pressed; the message then goes to the site's contact endpoint and is kept only to answer the request.",
+    "inputs": [
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      },
+      {
+        "id": "reply",
+        "kind": "text",
+        "label": "Reply address (optional)"
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Your message, tidied and ready to send"
+      }
+    ],
+    "states": {
+      "idle": "Empty form; the status line invites a message.",
+      "working": "Send pressed; the status line says the message is being sent.",
+      "success": "The status line reports the message was sent and names the reply address used, o",
+      "error": "A field is missing or the send failed; values stay in the fields and the error names what to fix.",
+      "empty": "The message holds only spaces after trim; the status line asks for the actual message."
+    },
+    "validation": [
+      {
+        "id": "message-required",
+        "rule": "message is non-empty after trim",
+        "message": "Write your message so it can be answered."
+      },
+      {
+        "id": "reply-format",
+        "rule": "reply, when given, contains @",
+        "message": "Check the reply address, or leave it empty."
+      }
+    ],
+    "limits": {
+      "notes": "Plain text only, no attachments and no photographs; ask the visitor to paste the entered lettering text instead."
+    },
+    "telemetry": [
+      "form-submit"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "tattoo-lettering-workbench",
+    "title": "Tattoo lettering workbench",
+    "jtbd": "Type a name, quote or date once, compare four real tattoo font styles side by side, adjust size, spacing and mirror, and export a transparent PNG, path-only SVG, or A4/Letter PDF at your chosen cm/inch width with a 100 mm calibration line.",
+    "inputs": [
+      {
+        "id": "text",
+        "kind": "text",
+        "label": "Name, quote or date",
+        "help": "Keep the input exact — the workbench renders what you type.",
+        "placeholder": "Type your name, quote or date",
+        "required": true
+      },
+      {
+        "id": "size",
+        "kind": "number",
+        "label": "Size (20–120 pt)"
+      },
+      {
+        "id": "spacing",
+        "kind": "number",
+        "label": "Letter spacing (-4–20)"
+      },
+      {
+        "id": "mirror",
+        "kind": "select",
+        "label": "Mirror for transfer",
+        "options": [
+          {
+            "value": "off",
+            "label": "No mirror"
+          },
+          {
+            "value": "on",
+            "label": "Mirrored for transfer"
+          }
+        ]
+      },
+      {
+        "id": "width",
+        "kind": "number",
+        "label": "Print width"
+      },
+      {
+        "id": "unit",
+        "kind": "select",
+        "label": "Unit",
+        "options": [
+          {
+            "value": "cm",
+            "label": "cm"
+          },
+          {
+            "value": "inch",
+            "label": "inch"
+          }
+        ]
+      },
+      {
+        "id": "paper",
+        "kind": "select",
+        "label": "PDF paper",
+        "options": [
+          {
+            "value": "A4",
+            "label": "A4"
+          },
+          {
+            "value": "Letter",
+            "label": "Letter"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Four live specimen cards plus three exported files",
+      "description": "A four-up specimen grid renders the entered text in four real bundled fonts (flowing script, Old English blackletter, fine serif, bold traditional) with missing-glyph flags, then three downloads: a 30"
+    },
+    "acceptance": [
+      {
+        "id": "four-styles-one-input",
+        "given": {
+          "text": "Amelia James",
+          "size": "40",
+          "spacing": "4",
+          "mirror": "off",
+          "width": "12",
+          "unit": "cm",
+          "paper": "A4"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Amelia James"
+          },
+          {
+            "kind": "contains",
+            "value": "Flowing script"
+          },
+          {
+            "kind": "contains",
+            "value": "Bold traditional"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Missing glyph"
+          }
+        ]
+      },
+      {
+        "id": "spacing-and-size-re-render",
+        "given": {
+          "text": "Amelia James",
+          "size": "72",
+          "spacing": "-2",
+          "mirror": "off",
+          "width": "12",
+          "unit": "cm",
+          "paper": "A4"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Amelia James"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Missing glyph"
+          }
+        ]
+      },
+      {
+        "id": "mirror-flips-every-card",
+        "given": {
+          "text": "Amelia James",
+          "size": "40",
+          "spacing": "4",
+          "mirror": "on",
+          "width": "12",
+          "unit": "cm",
+          "paper": "A4"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Amelia James"
+          },
+          {
+            "kind": "contains",
+            "value": "Mirrored"
+          }
+        ]
+      },
+      {
+        "id": "missing-glyph-flag-not-substitut",
+        "given": {
+          "text": "Zoë ☾",
+          "size": "40",
+          "spacing": "4",
+          "mirror": "off",
+          "width": "12",
+          "unit": "cm",
+          "paper": "A4"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Zoë"
+          },
+          {
+            "kind": "contains",
+            "value": "Missing glyph"
+          }
+        ]
+      },
+      {
+        "id": "three-exports-produce-files",
+        "given": {
+          "text": "Amelia James",
+          "size": "40",
+          "spacing": "4",
+          "mirror": "off",
+          "width": "12",
+          "unit": "cm",
+          "paper": "A4"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Self-check passed: 300 DPI, transparent background"
+          },
+          {
+            "kind": "contains",
+            "value": "Self-check passed: paths only, no font dependencies"
+          },
+          {
+            "kind": "contains",
+            "value": "Self-check passed: 120.0 mm wide, calibration line 100 mm"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Runs entirely in the visitor's browser: text, rendering and every export are produced locally and never uploaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Type a name, quote or date once, compare four real tattoo font styles side by side, adjust size, spacing and mirror, and export a transparent PNG, path-only SVG, or A4/Letter PDF at your chosen cm/inch width with a 100 mm calibration line."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6901ab88e24a2aa684c30536c7fec0b1054e8d033a89403a77109cd263918873",
+  "assetPlan": [
+  {
+    "path": "/images/entities/export-png.svg",
+    "subject": "Transparent PNG",
+    "purpose": "",
+    "alt": "Transparent PNG",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "export-png",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/export-svg.svg",
+    "subject": "Path-only SVG",
+    "purpose": "",
+    "alt": "Path-only SVG",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "export-svg",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/export-pdf.svg",
+    "subject": "A4 or Letter PDF",
+    "purpose": "",
+    "alt": "A4 or Letter PDF",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "export-pdf",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#EFA71C;--surface:#FFFFFF;--surface-alt:#F7F2E5;--text:#14110C;--accent:#14110C;--on-accent:#FFFFFF;--line:#14110C;--radius:14px;--radius-control:10px;--ink-quiet:rgba(20,17,12,.78);--danger:#8A1710;--track:#E7D9AE;--heading-font:'Gloock',Georgia,'Times New Roman',serif;--body-font:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif}\nhtml,body{background:var(--background);color:var(--text)}\nbody{font-family:var(--body-font);line-height:1.62;-webkit-font-smoothing:antialiased}\nh1,h2,h3,.ss-hero h1{font-family:var(--heading-font);font-weight:400;letter-spacing:-.01em;text-wrap:balance}\np,li{text-wrap:pretty}\n::selection{background:var(--text);color:var(--background)}\n:focus-visible{outline:3px solid var(--text);outline-offset:2px}\n.ss-header{background:var(--background);color:var(--text)}\n.ss-footer,.ss-closing{background:var(--text);color:var(--background)}\n.ss-footer a,.ss-closing a{color:var(--background);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}\n.ss-tool{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius)}\n.ss-input,input[type=text],input[type=email],input[type=number],select,textarea{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius-control);color:var(--text);font-family:var(--body-font)}\n.ss-input:hover,input[type=text]:hover,input[type=email]:hover,input[type=number]:hover,select:hover,textarea:hover{background:#FBF7EC;border-color:#000}\n.ss-input:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--text);outline-offset:2px}\nselect{appearance:none;-webkit-appearance:none;padding-right:38px}\n.ss-primary{min-height:52px;border:2px solid var(--accent);border-radius:var(--radius-control);background:var(--accent);color:var(--on-accent);font-weight:600}\n.ss-primary:hover{background:#2B2216;border-color:#2B2216}\n.ss-primary:active{background:#0B0906}\n.ss-primary[aria-disabled='true'],.ss-primary:disabled{opacity:.42;cursor:not-allowed}\n.ss-secondary{min-height:46px;border:2px solid var(--line);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font-weight:600}\n.ss-secondary:hover{background:var(--surface-alt);border-color:#000}\n.ss-secondary:active{background:#EDE4CB}\n.ss-secondary[aria-disabled='true'],.ss-secondary:disabled{opacity:.42;cursor:not-allowed}\n.ss-field-label{font-weight:600}\n.ss-status{font-size:15px;color:var(--ink-quiet)}\n.ss-status.is-warn{color:var(--danger);font-weight:600}\n.specimen{background:var(--surface-alt);border-radius:10px}\n.specimen-name,.specimen-measure{font-size:13px;color:var(--ink-quiet)}\n.specimen-warn{font-size:13px;font-weight:600;color:var(--danger)}\n.cal-ticks{display:flex;justify-content:space-between;align-items:flex-end;height:14px;border-bottom:2px solid var(--line)}\n.cal-ticks span{width:2px;height:6px;background:var(--line)}\n.cal-ticks span:nth-child(1),.cal-ticks span:nth-child(6),.cal-ticks span:nth-child(11){height:14px}\n.cal-label{font-size:13px;color:var(--ink-quiet)}\nth{border-bottom:2px solid var(--line)}\ntr:nth-child(even) td{background:var(--surface-alt)}\n@keyframes specimen-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}\n[data-state='success'] .specimen{animation:specimen-in .32s cubic-bezier(.2,0,0,1) both}\n@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "support-message",
+    "tattoo-lettering-workbench"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Onest:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Gloock&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "The workbench",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Support",
+        "href": "/support/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "The site",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Tattoo Font Generator is an independent, free browser tool and is not affiliated with the typeface designers or brands it names. Exports are lettering references for you and your tattoo artist, not tattooing or medical advice."
+}
