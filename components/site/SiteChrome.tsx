@@ -56,11 +56,19 @@ export function SiteHeader({
   const resolvedLocale = currentLocale ?? (typeof locales?.[0] === "string" ? (locales[0] as Locale) : "en");
   void resolvedLocale;
 
+  const nav = config?.nav?.length ? config.nav : NAV;
   return (
     <>
       <Header
-        brand={<Brand name={config?.brandName ?? "Tattoo Font Generator"} href="/" />}
-        links={NAV.map((item) => (
+        brand={
+          <>
+            {config?.brandLogo ? (
+              <img src={config.brandLogo} alt="" className="brand-logo" />
+            ) : null}
+            <Brand name={config?.brandName ?? "Tattoo Font Generator"} href="/" />
+          </>
+        }
+        links={nav.map((item) => (
           <Link
             key={item.href}
             href={item.href}
@@ -92,15 +100,32 @@ export function SiteFooter({ config }: { config?: SiteConfig } = {}) {
       smallprint={config?.footerNote ? <span>{config.footerNote}</span> : null}
     >
       <nav aria-label="Footer">
-        <ul className="ss-footer-nav">
-          {NAV.map((item) => (
-            <li key={item.href}>
-              <Link href={item.href}>{item.label}</Link>
-            </li>
-          ))}
-        </ul>
+        {config?.footerGroups?.length ? (
+          config.footerGroups.map((group) => (
+            <div key={group.title} className="ss-footer-group">
+              <h3 className="ss-footer-title">{group.title}</h3>
+              <ul className="ss-footer-nav">
+                {group.links.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href}>{link.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        ) : (
+          <ul className="ss-footer-nav">
+            {NAV.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href}>{item.label}</Link>
+              </li>
+            ))}
+          </ul>
+        )}
       </nav>
       <style>{`
+        .ss-footer-group { margin-block-end: var(--space-s); }
+        .ss-footer-title { font-size: 0.85em; margin: 0 0 var(--space-xs); }
         .ss-footer-nav { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-s); }
         .ss-footer-nav a { color: inherit; }
       `}</style>

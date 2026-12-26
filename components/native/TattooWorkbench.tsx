@@ -9,6 +9,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { capabilityRunners } from "@/lib/capabilities";
+
 import {
   LETTERING_STYLES,
   SAMPLE_TEXT,
@@ -48,6 +50,7 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
   const [size, setSize] = useState(72);
   const [tracking, setTracking] = useState(0);
   const [mirror, setMirror] = useState(false);
+  const [unit, setUnit] = useState<"cm" | "in">("cm");
   const [more, setMore] = useState(false);
   const [leading, setLeading] = useState(100);
   const [widthMm, setWidthMm] = useState(120);
@@ -67,6 +70,25 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
       return;
     }
     try {
+      // The declared capability runner renders every style first; the workbench
+      // keeps its SVG cards from the same lettering engine for display.
+      const run = await capabilityRunners["tattoo-lettering-workbench"](
+        {
+          text: words,
+          size: String(size),
+          spacing: String(tracking),
+          mirror: mirror ? "on" : "off",
+          width: String(unit === "cm" ? widthMm / 10 : +(widthMm / 25.4).toFixed(2)),
+          unit,
+          paper,
+        },
+        { params: {} },
+      );
+      if (run.status === "error") {
+        if (id !== runId.current) return;
+        setStatus({ kind: "error", message: t.statusRenderError });
+        return;
+      }
       const next: Record<string, SpecimenResult> = {};
       for (const style of LETTERING_STYLES) {
         await loadFont(style.id);
@@ -86,7 +108,7 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
       if (id !== runId.current) return;
       setStatus({ kind: "error", message: t.statusRenderError });
     }
-  }, [text, size, tracking, leading, t]);
+  }, [text, size, tracking, leading, mirror, unit, widthMm, paper, t]);
 
   useEffect(() => {
     void renderAll();
@@ -152,7 +174,7 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
   const readout = results[LETTERING_STYLES[0].id];
 
   return (
-    <div className="ss-tool" data-capability="tattoo-lettering-workbench">
+    <div className="ss-tool" data-capability="tattoo-lettering-workbench" data-operation="render-lettering">
       <h2>{t.wbHeading}</h2>
       <p role="status" aria-live="polite" className="ss-tool-status">{status.message}</p>
 
@@ -162,6 +184,7 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
           <input
             id="wb-text"
             type="text"
+            data-tool-input="text"
             value={text}
             maxLength={60}
             placeholder={t.placeholderLettering}
@@ -175,14 +198,17 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
 
       <div className="ss-tool-controls">
         <label htmlFor="wb-size">{t.labelSize} ({t.sizeUnit})</label>
-        <input id="wb-size" type="range" min={SIZE_MIN} max={SIZE_MAX} value={size}
+        <input id="wb-size" type="range" data-tool-input="size" min={SIZE_MIN} max={SIZE_MAX} value={size}
           onChange={(e) => setSize(Number(e.target.value))} />
         <label htmlFor="wb-spacing">{t.labelSpacing} ({t.spacingUnit})</label>
-        <input id="wb-spacing" type="range" min={TRACK_MIN} max={TRACK_MAX} value={tracking}
+        <input id="wb-spacing" type="range" data-tool-input="spacing" min={TRACK_MIN} max={TRACK_MAX} value={tracking}
           onChange={(e) => setTracking(Number(e.target.value))} />
-        <button type="button" aria-pressed={mirror} className="ss-btn" onClick={() => setMirror((m) => !m)}>
-          {mirror ? t.mirrorOn : t.mirrorOff}
-        </button>
+        <label htmlFor="wb-mirror">Mirror</label>
+        <select id="wb-mirror" data-tool-input="mirror" value={mirror ? "on" : "off"}
+          onChange={(e) => setMirror(e.target.value === "on")}>
+          <option value="off">{t.mirrorOff}</option>
+          <option value="on">{t.mirrorOn}</option>
+        </select>
         <button type="button" className="ss-btn" aria-expanded={more}
           onClick={() => setMore((m) => !m)}>
           {more ? t.lessOptions : t.moreOptions}
@@ -191,11 +217,23 @@ export default function TattooWorkbench({ s }: { s: UiStrings }) {
 
       {more ? (
         <div className="ss-tool-more">
-          <label htmlFor="wb-width">{t.labelWidth} (mm)</label>
-          <input id="wb-width" type="number" min={30} max={paper === "A4" ? 210 : 215}
-            value={widthMm} onChange={(e) => setWidthMm(Number(e.target.value))} />
+          <label htmlFor="wb-width">{t.labelWidth} ({unit === "cm" ? "cm" : "in"})</label>
+          <input id="wb-width" type="number" data-tool-input="width" min={unit === "cm" ? 3 : 1.2}
+            max={unit === "cm" ? 21 : 8.5} step={unit === "cm" ? 0.5 : 0.25}
+            value={unit === "cm" ? +(widthMm / 10).toFixed(1) : +(widthMm / 25.4).toFixed(2)}
+            onChange={(e) => {
+              const v = Number(e.target.value);
+              if (!Number.isFinite(v)) return;
+              setWidthMm(unit === "cm" ? v * 10 : v * 25.4);
+            }} />
+          <label htmlFor="wb-unit">Units</label>
+          <select id="wb-unit" data-tool-input="unit" value={unit}
+            onChange={(e) => setUnit(e.target.value as "cm" | "in")}>
+            <option value="cm">cm</option>
+            <option value="in">inch</option>
+          </select>
           <label htmlFor="wb-paper">{t.labelPaper}</label>
-          <select id="wb-paper" value={paper} onChange={(e) => setPaper(e.target.value as "A4" | "Letter")}>
+          <select id="wb-paper" data-tool-input="paper" value={paper} onChange={(e) => setPaper(e.target.value as "A4" | "Letter")}>
             <option value="A4">{t.paperA4}</option>
             <option value="Letter">{t.paperLetter}</option>
           </select>
