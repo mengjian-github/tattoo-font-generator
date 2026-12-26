@@ -1,0 +1,76 @@
+{
+  "title": "Tattoo Font Generator Support – Lettering & Export Help",
+  "description": "Get help with lettering styles, missing characters, sizing, mirrored layouts and file exports in Tattoo Font Generator, or send a support message.",
+  "h1": "Support",
+  "heroText": "Use the message form on this page to ask Tattoo Font Generator for help with a lettering result, a missing character or an exported file. Include the exact text you entered and what you expected so the issue can be checked directly.",
+  "ctas": [
+    {
+      "label": "Open the lettering tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "lettering-help",
+      "title": "Lettering and date checks",
+      "body": "Most lettering questions can be pinned down by comparing the entered text with the style and glyphs shown on screen.",
+      "items": [
+        {
+          "title": "Style comparisons",
+          "body": "For questions about cursive tattoo fonts or blackletter lettering, name the style you selected and describe the stroke or spacing difference you expected."
+        },
+        {
+          "title": "Missing characters",
+          "body": "Paste the exact accented letter, apostrophe or symbol that triggered a missing-glyph warning. Do not replace it with a lookalike character."
+        },
+        {
+          "title": "Date layouts",
+          "body": "For a roman numerals date question, write the original date, its date format and the numeral sequence you expected. The entered date should remain unchanged."
+        }
+      ]
+    },
+    {
+      "id": "export-help",
+      "title": "Export and transfer checks",
+      "body": "Tell us which output failed and include the settings that affect its dimensions or orientation.",
+      "items": [
+        {
+          "title": "PNG and SVG output",
+          "body": "For a transparent PNG export issue, state the chosen width and unit, plus whether the background or edge looked wrong when opened."
+        },
+        {
+          "title": "Print scale",
+          "body": "For PDF sizing, include A4 or Letter, the chosen width in centimetres or inches, and the measurement you got from the printed 100 mm calibration line."
+        },
+        {
+          "title": "Mirrored reference",
+          "body": "When asking about mirror for tattoo transfer, say whether the preview or the exported file was reversed and attach no personal photographs."
+        }
+      ]
+    },
+    {
+      "id": "send-message",
+      "title": "Send a support message",
+      "body": "Write through the form on this page with one clear problem per message. Add your browser and device type, the entered text, the style and export settings, and the result you expected. You can also try the [free lettering workbench](/) again after resetting your settings; if the problem returns, mention that you reset them. Replies depend on the contact details you supply in the form, and detailed reproduction notes help avoid extra back-and-forth."
+    },
+    {
+      "id": "limits",
+      "title": "What support cannot do",
+      "body": "Tattoo Font Generator cannot judge whether a design is safe or suitable for your skin, redraw lettering by hand, or give tattooing advice. A tattoo artist must approve any tattoo stencil reference and final placement. Support also cannot recover text or favorites that were cleared from your own browser storage."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Support",
+    "author": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    }
+  }
+}
