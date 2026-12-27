@@ -330,12 +330,6 @@ async function sessionFromRequest(request, env) {
 }
 
 function signUnavailableResponse(request, status = 409) {
-  if (wantsBrowser(request)) {
-    const url = new URL(request.url);
-    url.pathname = "/";
-    url.search = "sign-in=unavailable";
-    return new Response(null, { status: 302, headers: { Location: url.toString(), "Cache-Control": "no-store" } });
-  }
   return apiJson({ ok: false, error: "sign_in_not_configured" }, status);
 }
 
@@ -501,7 +495,7 @@ async function handleApi(request, env) {
   // credentials): the account area stays honest — no session, no sign-in —
   // and nothing here throws. handleShipsiteAuth has already had its chance at
   // the top of fetch; it returned null, so these are the fallbacks.
-  if (pathname === "/api/auth/config") return apiJson({ ready: false, reason: "sign_in_not_configured", sign_in_ready: false }, 200);
+  if (pathname === "/api/auth/config") return apiJson({ sign_in_ready: false }, 200);
   if (pathname === "/api/auth/me") {
     const session = await sessionFromRequest(request, env);
     if (!session) return apiJson({ signedIn: false }, 401);

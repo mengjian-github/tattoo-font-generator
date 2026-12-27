@@ -88,7 +88,7 @@ export function SiteHeader({
         brand={
           <>
             {config?.brandLogo ? (
-              <img src={config.brandLogo} alt="" className="brand-logo" />
+              <img src={config.brandLogo} alt={config?.brandName ?? "Tattoo Font Generator"} className="brand-logo" />
             ) : null}
             <Brand name={config?.brandName ?? "Tattoo Font Generator"} href="/" />
           </>
