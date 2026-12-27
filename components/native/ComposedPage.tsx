@@ -5,6 +5,7 @@ import { Container, Faq, Footer, Header, inline, Points, Section } from "../Layo
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import type { PageContent, PageSection, PageTable } from "@/lib/content";
 import { ContactForm } from "./ContactForm";
+import NameExamples from "./NameExamples";
 import TattooWorkbench from "./TattooWorkbench";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
@@ -89,6 +90,10 @@ export function ComposedPage({
               <TattooWorkbench s={strings} />
               {section.body ? <p className="ss-tool-intro">{inline(section.body)}</p> : null}
               <SectionBody section={section} />
+            </Section>
+          ) : section.id === "name-examples" ? (
+            <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+              <NameExamples section={section} />
             </Section>
           ) : section.id === "faq" ? (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
