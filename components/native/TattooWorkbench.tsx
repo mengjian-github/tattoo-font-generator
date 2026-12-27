@@ -177,6 +177,9 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
             <option value="in">{t.unitIn}</option>
           </select>
         </div>
+      </div>
+      <details className="wb-more">
+        <summary>More options</summary>
         <div className="wb-field">
           <label htmlFor="wb-paper">{t.labelPaper}</label>
           <select id="wb-paper" data-tool-input="paper" value={paper}
@@ -185,7 +188,7 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
             <option value="Letter">{t.paperLetter}</option>
           </select>
         </div>
-      </div>
+      </details>
       <div className="wb-line wb-submit">
         <button className="btn btn-primary" type="button" data-jtbd-action="tattoo-lettering-workbench"
           disabled={!words || saving} aria-disabled={!words || saving} onClick={()=>void renderAll()}>{t.headerCta}</button>
@@ -216,13 +219,26 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
                     {formatMessage(t.missingGlyph,{chars:card.missing.join(" ")})} {t.glyphFallback}
                   </p>}
                   {canPrint && !printable && card.svg && !card.missing.length && <p className="wb-issue">{t.paperTooSmall}</p>}
-                  <div className="wb-downloads">
-                    {(["png","svg","pdf"] as const).map(kind=>
-                      <button type="button" key={kind} className="btn btn-secondary"
-                        disabled={blocked || (kind === "pdf" && !printable)} onClick={()=>void save(card,kind)}>
-                        {kind==="png"?t.exportPng:kind==="svg"?t.exportSvg:t.exportPdf}
-                      </button>)}
-                  </div>
+                  {i === 0 ? (
+                    <div className="wb-downloads">
+                      {(["png","svg","pdf"] as const).map(kind=>
+                        <button type="button" key={kind} className="btn btn-secondary"
+                          disabled={blocked || (kind === "pdf" && !printable)} onClick={()=>void save(card,kind)}>
+                          {kind==="png"?t.exportPng:kind==="svg"?t.exportSvg:t.exportPdf}
+                        </button>)}
+                    </div>
+                  ) : (
+                    <details className="wb-dl">
+                      <summary>Download {label}</summary>
+                      <div className="wb-downloads">
+                        {(["png","svg","pdf"] as const).map(kind=>
+                          <button type="button" key={kind} className="btn btn-secondary"
+                            disabled={blocked || (kind === "pdf" && !printable)} onClick={()=>void save(card,kind)}>
+                            {kind==="png"?t.exportPng:kind==="svg"?t.exportSvg:t.exportPdf}
+                          </button>)}
+                      </div>
+                    </details>
+                  )}
                 </figure>
               );
             })}
