@@ -91,6 +91,18 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
     return () => { clearTimeout(timer.current); active.current++; };
   }, [renderAll, words, revision]);
 
+  // "Try this name" chips elsewhere on the page load their text into the input.
+  useEffect(() => {
+    const onSetText = (event: Event) => {
+      const detail = (event as CustomEvent<string>).detail;
+      if (typeof detail !== "string" || !detail) return;
+      edit();
+      setText(detail);
+    };
+    window.addEventListener("workbench-set-text", onSetText);
+    return () => window.removeEventListener("workbench-set-text", onSetText);
+  }, []);
+
   function edit() {
     setRevision((n) => n + 1);
     active.current++;

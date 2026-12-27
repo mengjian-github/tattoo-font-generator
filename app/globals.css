@@ -643,6 +643,15 @@ p {
 .wb-lettering .wb-downloads { display:grid; gap:6px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:auto; }
 .wb-lettering .wb-downloads button { padding:7px 2px; font-size:.91rem; }
 .wb-lettering .wb-issue { color:var(--bad,#9b2824); font-weight:600; overflow-wrap:anywhere; }
+
+/* Editable cursive name examples on the homepage */
+.name-examples { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px 20px; max-width:80ch; }
+.name-examples li { display:flex; flex-direction:column; gap:8px; margin:0; }
+.name-examples__load { display:flex; align-items:baseline; justify-content:space-between; gap:12px; text-align:left; cursor:pointer; font-family:var(--font-body); font-size:1.05rem; font-weight:700; color:var(--text); background:var(--surface-alt); border:1.5px solid var(--text); border-radius:var(--radius-control,10px); padding:10px 14px; }
+.name-examples__load:hover { background:var(--accent-soft, #fbe3bd); }
+.name-examples__load:focus-visible { outline:3px solid var(--accent-line); outline-offset:1px; }
+.name-examples__hint { font-size:.82rem; font-weight:600; color:var(--text-muted); white-space:nowrap; }
+.name-examples__note { margin:0; font-size:.94rem; line-height:1.5; color:var(--text-muted); max-width:75ch; }
 .wb-lettering .export-checks { list-style:disc; padding-inline-start:1.15rem; }
 @media(max-width:760px) {
   .wb-lettering .wb-settings { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }

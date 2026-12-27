@@ -41,6 +41,75 @@
       ]
     },
     {
+      "id": "name-examples",
+      "title": "Cursive name examples you can edit and try",
+      "body": "Real classic names that load straight into the cursive tattoo font generator workbench above — press a name, then redraw, mirror or switch units to see it at tattoo size.",
+      "items": [
+        {
+          "title": "Emma",
+          "body": "Short script name: check how the double m joins and whether the final a closes cleanly."
+        },
+        {
+          "title": "Charlotte",
+          "body": "Longer name — watch capital C's entry stroke and the tt crossing stay even at small width."
+        },
+        {
+          "title": "Henry",
+          "body": "Capital H with a flowing y descender; a good test of tails that reach without clipping."
+        },
+        {
+          "title": "Amelia",
+          "body": "Look at the two l ascenders and the m joins: connected script should stay readable at 2 cm."
+        },
+        {
+          "title": "William",
+          "body": "Capital W plus a double l — classic script lettering name that shows spacing rhythm well."
+        },
+        {
+          "title": "Olivia",
+          "body": "Round o's and a swashing l; check counters stay open when the lettering is mirrored."
+        },
+        {
+          "title": "James",
+          "body": "Compact name where the final s tail carries the whole flow — try mirroring for transfer."
+        },
+        {
+          "title": "Eleanor",
+          "body": "Capital E flourishes against narrow letters; confirm nothing clips at the canvas edge."
+        }
+      ]
+    },
+    {
+      "id": "style-checkpoints",
+      "title": "Style checkpoints before you commit",
+      "body": "Two quick inspection lists for the styles people ask about most, beyond flowing script.",
+      "items": [
+        {
+          "title": "Old English checkpoint",
+          "body": "Blackletter lettering: dense verticals and angular capitals. Test a capital initial alone, keep words short, and widen spacing before judging legibility."
+        },
+        {
+          "title": "Chicano checkpoint",
+          "body": "Fine-line script: connected joins between every letter, doubled letters (ll, ee) drawn as deliberate curls, and long final-letter tails — check each at print size."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Missing glyph boxes (□) and how to fix them",
+      "body": "If a style draws hollow boxes instead of letters, that font has no glyph for those characters.",
+      "items": [
+        {
+          "title": "Why boxes appear",
+          "body": "Every tattoo font covers a fixed character set. A character outside it — an accented letter, a symbol, an emoji — renders as the font's missing-glyph box (□). The workbench warns per style and clears the previous result when it happens."
+        },
+        {
+          "title": "Picking a fallback font",
+          "body": "First replace non-ASCII characters with plain letters. If the character must stay, switch the style to one with wider coverage, such as the flowing script or bold traditional face, and redraw. Check every character is drawn before exporting."
+        }
+      ]
+    },
+    {
       "id": "export-formats",
       "title": "Exports built for real files",
       "body": "Every export is drawn from glyph outlines, not from a screenshot of styled text. The table matches each format to its practical handoff.",
