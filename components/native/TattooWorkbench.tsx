@@ -183,41 +183,41 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
           {text === SAMPLE_TEXT ? t.undoSample : t.trySample}
         </button>
       </div>
-      <div className="wb-settings">
-        <div className="wb-field">
-          <label htmlFor="wb-size">{t.labelSize} · {size} {t.sizeUnit}</label>
-          <input id="wb-size" data-tool-input="size" type="range" min={20} max={120} value={size}
-            onChange={(e)=>{edit();setSize(Number(e.target.value));}} />
-        </div>
-        <div className="wb-field">
-          <label htmlFor="wb-spacing">{t.labelSpacing} · {tracking} {t.sizeUnit}</label>
-          <input id="wb-spacing" data-tool-input="spacing" type="range" min={-4} max={20} value={tracking}
-            onChange={(e)=>{edit();setTracking(Number(e.target.value));}} />
-        </div>
-        <div className="wb-field">
-          <label htmlFor="wb-mirror">{t.labelMirror}</label>
-          <select id="wb-mirror" data-tool-input="mirror" value={mirror ? "on":"off"}
-            onChange={(e)=>{if ((e.target.value === "on")!==mirror) {edit();setMirror(e.target.value==="on");}}}>
-            <option value="off">{t.mirrorOff}</option>
-            <option value="on">{t.mirrorOn}</option>
-          </select>
-        </div>
-        <div className="wb-field">
-          <label htmlFor="wb-width">{t.labelWidth}</label>
-          <input id="wb-width" data-tool-input="width" type="number" min={unit==="cm"?0.1:0.04} step="any"
-            value={width} aria-invalid={!canPrint} onChange={(e)=>{edit();setWidth(e.target.value);}} />
-        </div>
-        <div className="wb-field">
-          <label htmlFor="wb-unit">{t.labelUnit}</label>
-          <select id="wb-unit" data-tool-input="unit" value={unit}
-            onChange={(e)=>{if(e.target.value!==unit){edit();setUnit(e.target.value);}}}>
-            <option value="cm">{t.unitCm}</option>
-            <option value="in">{t.unitIn}</option>
-          </select>
-        </div>
-      </div>
       <details className="wb-more">
         <summary>More options</summary>
+        <div className="wb-settings">
+          <div className="wb-field">
+            <label htmlFor="wb-size">{t.labelSize} · {size} {t.sizeUnit}</label>
+            <input id="wb-size" data-tool-input="size" type="range" min={20} max={120} value={size}
+              onChange={(e)=>{edit();setSize(Number(e.target.value));}} />
+          </div>
+          <div className="wb-field">
+            <label htmlFor="wb-spacing">{t.labelSpacing} · {tracking} {t.sizeUnit}</label>
+            <input id="wb-spacing" data-tool-input="spacing" type="range" min={-4} max={20} value={tracking}
+              onChange={(e)=>{edit();setTracking(Number(e.target.value));}} />
+          </div>
+          <div className="wb-field">
+            <label htmlFor="wb-mirror">{t.labelMirror}</label>
+            <select id="wb-mirror" data-tool-input="mirror" value={mirror ? "on":"off"}
+              onChange={(e)=>{if ((e.target.value === "on")!==mirror) {edit();setMirror(e.target.value==="on");}}}>
+              <option value="off">{t.mirrorOff}</option>
+              <option value="on">{t.mirrorOn}</option>
+            </select>
+          </div>
+          <div className="wb-field">
+            <label htmlFor="wb-width">{t.labelWidth}</label>
+            <input id="wb-width" data-tool-input="width" type="number" min={unit==="cm"?0.1:0.04} step="any"
+              value={width} aria-invalid={!canPrint} onChange={(e)=>{edit();setWidth(e.target.value);}} />
+          </div>
+          <div className="wb-field">
+            <label htmlFor="wb-unit">{t.labelUnit}</label>
+            <select id="wb-unit" data-tool-input="unit" value={unit}
+              onChange={(e)=>{if(e.target.value!==unit){edit();setUnit(e.target.value);}}}>
+              <option value="cm">{t.unitCm}</option>
+              <option value="in">{t.unitIn}</option>
+            </select>
+          </div>
+        </div>
         <div className="wb-field">
           <label htmlFor="wb-paper">{t.labelPaper}</label>
           <select id="wb-paper" data-tool-input="paper" value={paper}

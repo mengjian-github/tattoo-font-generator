@@ -19,7 +19,7 @@
     {
       "id": "privacy",
       "title": "Your text stays in your browser",
-      "body": "Your text and exports are processed locally on your device. Nothing you type or export is uploaded to a server. For the full details, read the [privacy policy](/privacy/)."
+      "body": "Runs entirely in the visitor's browser: text, rendering and every export are produced locally and never uploaded. For the full details, read the [privacy policy](/privacy/)."
     },
     {
       "id": "exports",
