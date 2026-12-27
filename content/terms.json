@@ -1,0 +1,71 @@
+{
+  "title": "Tattoo Font Generator Terms – Free Tool & Lettering Use",
+  "description": "Terms for using Tattoo Font Generator, including acceptable use, font licensing, exported artwork and tattoo artist review.",
+  "h1": "Terms of Service",
+  "heroText": "By using Tattoo Font Generator, you agree to these terms. The workbench is provided free of charge for comparing lettering styles and exporting your chosen layouts.",
+  "ctas": [
+    {
+      "label": "Open the free tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "permitted-use",
+      "title": "Using the workbench",
+      "body": "You may enter names, short quotes and dates, compare the supplied styles, adjust layout and export the results for personal or client reference.",
+      "items": [
+        {
+          "title": "Your entered text",
+          "body": "You are responsible for the words and dates you enter and for having any rights needed to use text owned by someone else."
+        },
+        {
+          "title": "Acceptable use",
+          "body": "Do not disrupt the service, probe its security controls, scrape it abusively or misrepresent its output as an official document."
+        },
+        {
+          "title": "No account required",
+          "body": "The free tool and its exports do not require registration, and you must not interfere with that access for other visitors."
+        }
+      ]
+    },
+    {
+      "id": "fonts-exports",
+      "title": "Fonts and exported files",
+      "body": "Bundled fonts are used under their applicable embedding and distribution licenses, with font license attribution and license notices supplied with the site.",
+      "items": [
+        {
+          "title": "Real font outlines",
+          "body": "Exports use the outlines of the bundled fonts rather than substituted lookalike characters, so glyph coverage limits still apply to the text you enter."
+        },
+        {
+          "title": "SVG and print files",
+          "body": "Exported SVG files contain paths rather than live font dependencies or executable scripts. PDF output is supplied with a calibration line for checking print scale."
+        },
+        {
+          "title": "Your responsibility",
+          "body": "Check spelling, glyph warnings, dimensions and mirrored orientation in the exported file before passing it to anyone else."
+        }
+      ]
+    },
+    {
+      "id": "no-advice",
+      "title": "Tattoos and professional judgment",
+      "body": "Tattoo Font Generator supplies lettering layouts, not medical, safety or tattooing advice. Skin placement, sizing on a body, stencil preparation and whether fine detail will age well are decisions for a qualified tattoo artist. The service is provided as available, without a promise that every character exists in every font or that the site will never experience an interruption. To report a fault, use the [support form](/support/); privacy handling is explained in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service",
+    "author": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    }
+  }
+}

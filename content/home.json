@@ -1,0 +1,385 @@
+{
+  "title": "Tattoo Font Generator – Compare 4 Styles, Export PNG, SVG, PDF",
+  "description": "Tattoo Font Generator is a free browser workbench to compare four real lettering styles side by side and export transparent PNG, path SVG or sized PDF files.",
+  "h1": "Tattoo Font Generator",
+  "heroText": "Turn one name, short quote or date into four genuinely different lettering styles side by side. This free version includes every adjustment and export, with no account or payment step.",
+  "ctas": [
+    {
+      "label": "Compare my lettering",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your lettering workbench",
+      "body": "Start from the editable sample or replace it with your own words. Four specimen cards redraw from the same text once their fonts finish loading.",
+      "items": [
+        {
+          "title": "Keep the input exact",
+          "body": "Names with apostrophes, accented letters and intentional punctuation stay as entered, so you judge the spelling you actually plan to use."
+        },
+        {
+          "title": "Refine three essentials",
+          "body": "Change size to test presence, spacing to open or tighten a line, and mirror to reverse the whole layout for transfer preparation."
+        },
+        {
+          "title": "Reset without starting over",
+          "body": "If an experiment drifts too far, reset restores the default arrangement while leaving you ready to adjust your wording again."
+        },
+        {
+          "title": "Comfortable on small screens",
+          "body": "The workbench supports keyboard operation and keeps specimen cards readable on narrow phones without forcing page-wide sideways scrolling."
+        },
+        {
+          "title": "Honest working states",
+          "body": "Empty input invites words, loading waits for real font files, and an export message confirms a file only after the browser creates it."
+        }
+      ]
+    },
+    {
+      "id": "lettering-styles",
+      "title": "Four distinct lettering directions",
+      "body": "These cards use separately designed fonts with different skeletons, stroke weights and terminals, never one face dressed up as four variants.",
+      "items": [
+        {
+          "title": "Flowing script",
+          "body": "A script tattoo font suits connected movement and informal signatures. Inspect joins between letters closely, especially around double letters and capital initials."
+        },
+        {
+          "title": "Old English blackletter",
+          "body": "An old english tattoo font brings dense vertical rhythm and angular detailing. Short words read cleanly; long sentences need generous spacing to stay legible."
+        },
+        {
+          "title": "Fine serif lettering",
+          "body": "Fine line lettering emphasizes slender strokes and restrained serifs. Compare counters, the enclosed spaces inside letters such as o and e, at your intended width."
+        },
+        {
+          "title": "Bold traditional type",
+          "body": "Heavy, steady stems give bold traditional lettering strong contrast against skin. It can anchor a short motto or surname without delicate ornamental details."
+        },
+        {
+          "title": "Name tattoo fonts in context",
+          "body": "Comparing name tattoo fonts side by side reveals capitals, descenders and letter spacing together, rather than judging a single isolated initial."
+        }
+      ]
+    },
+    {
+      "id": "names-and-quotes",
+      "title": "Setting names and short quotes",
+      "body": "Typography changes how a personal line feels before anyone reads its meaning. A few small checks prevent surprises on paper and skin.",
+      "items": [
+        {
+          "title": "Test capitalization",
+          "body": "ALL CAPS creates even height and firm presence, while Initial Capitals let ascenders and descenders form a varied silhouette. Compare both by editing case."
+        },
+        {
+          "title": "Watch apostrophes and dashes",
+          "body": "A possessive name such as James’s or a dedication with a hyphen depends on punctuation glyphs. Confirm each mark appears in the chosen style."
+        },
+        {
+          "title": "Mind script connections",
+          "body": "In cursive-like faces, unusually wide spacing can interrupt the visual flow between lowercase letters. Tight spacing can merge loops, so inspect word interiors."
+        },
+        {
+          "title": "Break a long quote intentionally",
+          "body": "Longer lines become very wide at a fixed lettering size. Shorten the wording or compare how the line sits on a rectangular stencil reference."
+        },
+        {
+          "title": "Keep the meaning unambiguous",
+          "body": "Decorative capitals can resemble other letters. Read the specimen aloud, then trace each character from first letter to last before saving."
+        }
+      ]
+    },
+    {
+      "id": "date-layouts",
+      "title": "Dates, numerals and Roman characters",
+      "body": "A date looks compact in digits and much wider when spelled with Roman characters. Preview the exact string you intend to hand over.",
+      "items": [
+        {
+          "title": "Check separators",
+          "body": "Periods, hyphens, slashes and middle dots occupy different widths in each font. Make sure the separator you typed is present and visually balanced."
+        },
+        {
+          "title": "Type Roman characters directly",
+          "body": "To preview a roman numerals date layout such as XIV·II·MMXXV, enter those letters yourself; the workbench renders your text without altering the date."
+        },
+        {
+          "title": "Leave room for M and W",
+          "body": "Wide letters increase the span of a date quickly. Measure the full string width rather than estimating from the length of a single digit."
+        },
+        {
+          "title": "Balance leading zeros",
+          "body": "A date such as 09·04·1998 has a different rhythm from 9 April 1998. Compare numeral forms for closed loops and clear ones."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "From words to a verified file",
+      "body": "The sequence below keeps spelling, glyph support, physical width and file format in the right order, so an export never hides an unresolved preview problem.",
+      "steps": [
+        {
+          "title": "Enter the exact wording",
+          "body": "Type over the editable sample with the final spelling, capitalization and punctuation. Because all four cards share that input, changing a character updates every comparison at once and prevents one style from being judged on different words."
+        },
+        {
+          "title": "Let the bundled fonts finish loading",
+          "body": "Each specimen is drawn only after its local font file is ready for outline rendering. Waiting for that load avoids falling back to a substitute system font, which would show letter shapes that your exported file does not contain."
+        },
+        {
+          "title": "Adjust size, spacing and orientation",
+          "body": "Set the scale of the lettering and the air between letters, then apply mirroring only when you need a reversed transfer reference. The same rendering state drives the visible cards and the exported artwork, keeping their arrangement aligned."
+        },
+        {
+          "title": "Resolve glyph warnings first",
+          "body": "Before exporting, read any missing-character notice and check the affected positions in the sample. Choose another style or revise the text rather than accepting a silent blank space or a lookalike symbol that changes what the line says."
+        },
+        {
+          "title": "Choose the format for its next use",
+          "body": "Pick PNG for a quick visual reference with a clear background, SVG for clean vector outlines in compatible artwork software, or PDF when physical print width matters. Save the downloaded file and keep the original text handy for a final spelling check."
+        }
+      ]
+    },
+    {
+      "id": "export-formats",
+      "title": "Exports built for real files",
+      "body": "Every export is drawn from glyph outlines, not from a screenshot of styled text. The table matches each format to its practical handoff.",
+      "items": [
+        {
+          "title": "Transparent PNG for mockups",
+          "body": "A clear background lets lettering sit over a body-part photo or reference image without a solid white box covering the underlying picture."
+        },
+        {
+          "title": "SVG without font dependencies",
+          "body": "Because letters become paths, the recipient does not need the original typeface installed. There is no script or foreignObject markup hidden inside."
+        },
+        {
+          "title": "Print PDF at actual size",
+          "body": "For print PDF actual size output, choose A4 or Letter, enter the desired width in centimeters or inches, and print at 100 percent. Disable Fit to page or Shrink oversized pages."
+        },
+        {
+          "title": "Measure the 100 mm line",
+          "body": "Before judging the lettering, measure the printed 100 mm calibration line with a ruler. If it does not measure 100 mm, correct the printer scale first."
+        },
+        {
+          "title": "No clipped flourishes",
+          "body": "Outline bounds account for swashes and descenders when placing artwork on the page, so extended terminals are not cut off at the paper or canvas edge."
+        }
+      ],
+      "table": {
+        "caption": "Choose the file by what your tattoo artist will do with it",
+        "columns": [
+          "Format",
+          "What the file contains",
+          "Best next step"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Transparent PNG",
+              "Raster lettering on a clear background with no white rectangle",
+              "Drop into a placement mockup or send a quick visual reference"
+            ],
+            "status": "working",
+            "recordKey": "export-png",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://tattoo-font-generator.net/"
+          },
+          {
+            "cells": [
+              "Path-only SVG",
+              "Standalone vector outlines with no font dependency or executable markup",
+              "Open in vector-capable artwork software for clean scaling"
+            ],
+            "status": "working",
+            "recordKey": "export-svg",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://tattoo-font-generator.net/"
+          },
+          {
+            "cells": [
+              "A4 or Letter PDF",
+              "Vector lettering placed at your chosen cm or inch width with a calibration line",
+              "Print without scaling and verify the page with a ruler"
+            ],
+            "status": "working",
+            "recordKey": "export-pdf",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://tattoo-font-generator.net/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "scale-and-mirror",
+      "title": "Physical size, placement and mirror checks",
+      "body": "Screen zoom and paper size answer different questions. Treat the printed sheet as a placement conversation with your artist, not a final stencil instruction.",
+      "items": [
+        {
+          "title": "Decide width before height",
+          "body": "Set the full lettering width for the body area you have in mind. Narrower widths reduce letter height too, which can make counters and fine strokes close up."
+        },
+        {
+          "title": "Make a paper cutout",
+          "body": "Cut around the printed words and hold the paper lightly in position with relaxed posture. A flat phone image cannot show how a curve wraps around an arm or ribs."
+        },
+        {
+          "title": "Mirror only for the right step",
+          "body": "Mirroring reverses the complete word image for transfer workflows that expect a reversed reference. Keep an unmirrored copy beside it so spelling remains easy to verify."
+        },
+        {
+          "title": "Separate reference from stencil",
+          "body": "Your tattoo artist may redraw line weights, simplify joins or adjust the layout for skin movement. Those professional changes are normal and are not errors in your preview."
+        }
+      ]
+    },
+    {
+      "id": "glyphs-and-licenses",
+      "title": "Real glyphs and clear licenses",
+      "body": "Bundled fonts are packaged with the site and selected for web embedding and document export. Their outlines are used directly, with no Unicode character substitution.",
+      "items": [
+        {
+          "title": "No fake fancy characters",
+          "body": "Copy-and-paste stylized text swaps ordinary letters for unrelated mathematical symbols. Those characters often lack consistent spacing and are not genuine outlines from one typeface."
+        },
+        {
+          "title": "A visible missing glyphs warning",
+          "body": "If a font lacks a character you entered, a missing glyphs warning identifies the unsupported character instead of silently inserting a box or borrowing another font's shape."
+        },
+        {
+          "title": "Coverage across punctuation",
+          "body": "Straight and curly apostrophes, accented capitals and lowercase letters deserve individual checks. A style can support basic English yet omit one particular accent or symbol."
+        },
+        {
+          "title": "Permissions you can inspect",
+          "body": "Bundled typefaces are used under licenses such as the SIL Open Font License, which allows embedding fonts and using them in documents under its stated conditions."
+        },
+        {
+          "title": "Attribution and license records",
+          "body": "Font author, source and license notices accompany the bundled font information. The license governs the font software; your exported lettering reference remains artwork you can share with your artist."
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-independence",
+      "title": "Local processing and independence",
+      "body": "Your words are rendered in your own browser, and font files are served as static assets. Lettering text and exported artwork are not uploaded for processing.",
+      "items": [
+        {
+          "title": "Nothing sent to a rendering API",
+          "body": "Previewing and generating files use no paid cloud generation calls. Closing the page after downloading leaves the files you saved on your device, not on a remote account."
+        },
+        {
+          "title": "Local favorites",
+          "body": "When you favorite a style combination, that preference is stored locally in this browser for later visits. It is not tied to a profile or an email address."
+        },
+        {
+          "title": "Clearing saved preferences",
+          "body": "Removing this site's stored browser data clears saved favorites and local settings. Our [privacy policy](/privacy/) explains the limited site data categories and retention."
+        },
+        {
+          "title": "Independent workbench",
+          "body": "Tattoo Font Generator is independent and is not affiliated with, endorsed by or sponsored by the typeface designers or brands it names. Use is covered by our [terms of service](/terms/)."
+        },
+        {
+          "title": "Licensing reference",
+          "body": "The [SIL Open Font License](https://openfontlicense.org/) explains embedding, document use and reserved font names. Bundled license notices remain part of the site’s attribution records."
+        }
+      ]
+    },
+    {
+      "id": "artist-handoff",
+      "title": "Taking the result to your artist",
+      "body": "A useful tattoo lettering reference answers three questions quickly: what the exact words say, which letter style you prefer, and how wide the line should sit.",
+      "items": [
+        {
+          "title": "Send PDF for scale",
+          "body": "Give the artist the measured PDF when physical size is the main decision, and mention that you already checked the printed calibration line at 100 percent."
+        },
+        {
+          "title": "Send SVG for clean outlines",
+          "body": "If your artist works in vector software, path-only SVG gives them scalable letter shapes they can adapt without tracing a low-resolution screenshot."
+        },
+        {
+          "title": "Send PNG for placement",
+          "body": "A transparent PNG is convenient for placing lettering over a reference photo, but its pixel dimensions alone do not define a physical tattoo width."
+        },
+        {
+          "title": "Agree on final edits",
+          "body": "Fine lines can heal differently from bold strokes, and very tight joins can soften over time. Let the artist advise on minimum sizes and spacing for skin."
+        },
+        {
+          "title": "Report a site issue clearly",
+          "body": "If a downloaded file looks wrong, note the exact text, chosen style, export format and paper or width setting, then write through our [support page](/support/)."
+        },
+        {
+          "title": "Know what directories do differently",
+          "body": "Catalogs such as [FontSpace's tattoo category](https://www.fontspace.com/category/tattoo) list installable font files under individual font licenses (page read 26 December 2026); this page renders lettering and exports artwork instead."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Common lettering questions",
+      "body": "Short answers on character support, physical dimensions and using your exported files."
+    },
+    {
+      "id": "ready-to-try",
+      "title": "Compare your words again",
+      "body": "Return to the specimen cards above and [try another wording in the workbench](/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Tattoo Font Generator free to use and export?",
+      "answer": "Yes. The free version includes comparing all four lettering styles, adjusting size, spacing and mirror, and exporting transparent PNG, path-only SVG and sized A4 or Letter PDF files. You do not need an account, and there is no checkout or paid upgrade step."
+    },
+    {
+      "question": "Why does one style show a missing glyph warning?",
+      "answer": "That typeface does not contain at least one character you entered, such as a particular accented letter, punctuation mark or symbol. The warning lets you change the text or pick another style before export. The workbench does not replace missing letters with lookalike characters from elsewhere."
+    },
+    {
+      "question": "How do I print my lettering at the exact size?",
+      "answer": "Export the PDF with your chosen width in centimeters or inches and select A4 or Letter paper. In your print dialog, choose 100% scale or Actual size, and turn off Fit to page. After printing, measure the 100 mm calibration line with a ruler before measuring your lettering."
+    },
+    {
+      "question": "Can I use the exported lettering for a real tattoo?",
+      "answer": "Yes, as a lettering reference you can discuss and refine with your tattoo artist. PNG, SVG and PDF files give clean outlines and measurable scale, but your artist still decides stencil preparation, safe line weight and final sizing for skin placement, curvature and long-term healing."
+    },
+    {
+      "question": "What is the difference between SVG and transparent PNG?",
+      "answer": "SVG stores each letter as vector outline paths, so it scales cleanly and does not require the original font to be installed. Transparent PNG is a pixel image with a clear background, useful for mockups and quick viewing, but enlarging it too far reduces crispness."
+    },
+    {
+      "question": "Does entering an accented name or an apostrophe change the date or spelling?",
+      "answer": "No. Your text is rendered as entered rather than automatically corrected or translated. Whether a particular accent or apostrophe appears depends on that bundled font's character coverage. If coverage is missing, you receive a warning and can choose another style without losing the original input."
+    },
+    {
+      "question": "Are the fonts safe to use in exported documents?",
+      "answer": "Only locally bundled fonts with embedding and document-use permission are included, with author and license attribution recorded. Licenses such as the SIL Open Font License permit font embedding and documents created with the fonts, while placing separate conditions on redistributing or selling the font software itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://tattoo-font-generator.net/#app",
+        "name": "Tattoo Font Generator",
+        "url": "https://tattoo-font-generator.net/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any modern web browser",
+        "description": "A browser workbench for comparing four tattoo lettering styles and exporting transparent PNG, path-only SVG and sized A4 or Letter PDF files.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}
