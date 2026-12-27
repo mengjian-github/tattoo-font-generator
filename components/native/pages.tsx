@@ -27,3 +27,7 @@ export function TermsPage(props: NativeRouteProps) {
 export function CookiesPage(props: NativeRouteProps) {
   return <ComposedPage {...props} />;
 }
+
+export function AboutPage(props: NativeRouteProps) {
+  return <ComposedPage {...props} />;
+}
