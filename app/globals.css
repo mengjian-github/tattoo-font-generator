@@ -337,7 +337,10 @@ p {
 }
 
 /* ——— Controls (one family, everywhere) ————————————————————— */
-.btn {
+/* .ss-btn is the same family: the composed-page hero CTA is an <a>, so it also
+   needs display, inline padding and no underline to match the buttons. */
+.btn,
+.ss-btn {
   appearance: none;
   border: none;
   border-radius: var(--radius-control);
@@ -346,9 +349,16 @@ p {
   font-size: 15px;
   padding: 12px 20px;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  text-decoration: none;
   transition: transform 0.1s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
-.btn-primary {
+.btn-primary,
+.ss-btn-primary,
+.ss-btn--primary {
   background: var(--accent);
   color: var(--accent-ink);
 }
@@ -677,28 +687,11 @@ p {
 
 .ss-header .ss-header-row > img.brand-logo { width:32px; height:32px; inline-size:32px; flex:0 0 32px; object-fit:contain; } @media(max-width:480px){.ss-header .ss-header-row > img.brand-logo{display:none}}
 
-/* Post-launch workbench clarity: every button looks like a button in every state. */
-.wb-lettering .btn,
-.wb-lettering .btn-secondary {
-  min-height: 44px;
+/* Workbench buttons use the site's one .btn family (primary / secondary / quiet), r10. */
+.wb-lettering .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--surface);
-  color: var(--text);
-  border: 2px solid var(--text);
-  border-radius: 8px;
-  padding: 10px 18px;
-}
-.wb-lettering .btn-primary,
-.wb-lettering .btn-primary[aria-disabled="true"] {
-  background: var(--accent);
-  color: var(--text);
-  border-color: var(--text);
-}
-.wb-lettering .btn-secondary:disabled {
-  background: var(--secondary-soft);
-  border-color: var(--text);
 }
 .wb-more {
   margin: 12px 0;

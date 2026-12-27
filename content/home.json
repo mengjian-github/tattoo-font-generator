@@ -14,7 +14,7 @@
     {
       "id": "tool",
       "title": "Your lettering workbench",
-      "body": "Rendered locally in your browser — your words are never uploaded. More answers: [common lettering questions](#faq).",
+      "body": "Runs entirely in the visitor's browser: text, rendering and every export are produced locally and never uploaded. More answers: [common lettering questions](#faq).",
       "items": []
     },
     {
