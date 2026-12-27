@@ -1,0 +1,52 @@
+{
+  "title": "Tattoo Font Generator Contact – Questions and Feedback",
+  "description": "Contact Tattoo Font Generator with feedback, privacy requests or site questions using the message form on this page.",
+  "h1": "Contact",
+  "heroText": "Write to Tattoo Font Generator through the message form on this page. Tell us what you were trying to make and include the details needed to act on your message.",
+  "ctas": [
+    {
+      "label": "Try the lettering tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to include",
+      "body": "Choose the subject closest to your message and give the specific facts that let the site owner act without guessing.",
+      "items": [
+        {
+          "title": "Feature ideas and feedback",
+          "body": "Describe the lettering task you were doing, the result you wanted and why the current workbench did not cover it. Include a concrete example rather than a general rating."
+        },
+        {
+          "title": "Privacy or deletion requests",
+          "body": "Identify the message you previously sent and the approximate date, and state whether you want access to or deletion of the contact details connected with it."
+        },
+        {
+          "title": "Site or content corrections",
+          "body": "Quote the page heading and the sentence you think is inaccurate, and explain what should be corrected."
+        }
+      ]
+    },
+    {
+      "id": "reply-and-limits",
+      "title": "Replies and what we cannot help with",
+      "body": "Provide a reply address in the form if you want a written response. Messages are reviewed by the independent owner of this site; complicated requests that need reproduction or file checks take longer than simple feedback. Please do not send payment card numbers, government identifiers or other sensitive documents. For step-by-step troubleshooting of a broken export or missing character, the [lettering support page](/support/) lists the exact settings to include. We cannot design custom hand-drawn tattoos, book appointments or recommend a tattoo studio."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact",
+    "author": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tattoo Font Generator"
+    }
+  }
+}
