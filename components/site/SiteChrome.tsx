@@ -12,6 +12,7 @@
  *     depends on a page passing `currentPath`.
  */
 
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -53,13 +54,36 @@ export function SiteHeader({
 } = {}) {
   // The router's own path: aria-current never depends on each page passing currentPath.
   const pathname = usePathname();
+  const wrap = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const menu = wrap.current?.querySelector<HTMLDetailsElement>(".ss-header-menu");
+    if (!menu) return;
+    const close = (e: Event) => { if (e.target instanceof Node && !menu.contains(e.target)) menu.open = false; };
+    const escape = (e: KeyboardEvent) => {
+      if (menu.open && e.key === "Escape" && !e.defaultPrevented) {
+        menu.open = false;
+        menu.querySelector("summary")?.focus({ preventScroll: true });
+      }
+    };
+    const reset = () => { if (!menu.getClientRects().length) menu.open = false; };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("focusin", close);
+    document.addEventListener("keydown", escape);
+    window.addEventListener("resize", reset);
+    return () => {
+      document.removeEventListener("pointerdown", close);
+      document.removeEventListener("focusin", close);
+      document.removeEventListener("keydown", escape);
+      window.removeEventListener("resize", reset);
+    };
+  }, [pathname]);
   const resolvedPath = currentPath ?? (typeof pathname === "string" ? pathname : "/");
   const resolvedLocale = currentLocale ?? (typeof locales?.[0] === "string" ? (locales[0] as Locale) : "en");
   void resolvedLocale;
 
   const nav = config?.nav?.length ? config.nav : NAV;
   return (
-    <>
+    <div ref={wrap} className="tattoo-header-slot">
       <Header
         brand={
           <>
@@ -79,19 +103,14 @@ export function SiteHeader({
             {item.label}
           </Link>
         ))}
-        actions={
-          <div className="ss-header-account">
-            <AccountArea />
-          </div>
-        }
+        actions={<AccountArea />}
       />
       <style>{`
-        .ss-header-account { flex: 0 0 auto; }
         .ss-nav-link { color: inherit; text-decoration: none; font-weight: 500; }
         .ss-nav-link:hover { text-decoration: underline; text-underline-offset: 0.2em; }
         .ss-nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.2em; }
       `}</style>
-    </>
+    </div>
   );
 }
 

@@ -713,3 +713,13 @@ p {
 .wb-dl .wb-downloads {
   margin-top: 8px;
 }
+
+/* Layout and interaction for the shared site navigation. */
+.tattoo-header-slot { display:contents; }
+a.ss-skip:not(:focus) { position:absolute; left:0; top:0; transform:translateY(calc(-100% - 6px)); }
+a.ss-skip:focus { position:absolute; left:12px; top:10px; z-index:100; padding:8px 12px; color:var(--text); background:var(--surface); }
+.ss-header .ss-header-row .ss-header-menu > summary { min-inline-size:44px; min-block-size:44px; justify-content:center; align-items:center; }
+.ss-header .ss-header-actions > [data-shipsite-account="signed-in"] { color:var(--text); background:var(--background); border-radius:999px; }
+@media(max-width:640px){
+  .ss-header .ss-header-row .ss-brand-name { text-wrap:balance; }
+}
