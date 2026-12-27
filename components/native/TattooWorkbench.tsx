@@ -108,6 +108,18 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
     else { oldText.current = text; setText(SAMPLE_TEXT); }
   }
 
+  function triggerFile(f: { blob: Blob; filename: string }) {
+    const link = document.createElement("a");
+    const url = URL.createObjectURL(f.blob);
+    link.href = url;
+    link.download = f.filename;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    return formatMessage(t.downloadDone, {name:f.filename, size:Math.ceil(f.blob.size/1024) + " KB"});
+  }
+
   async function save(spec: SpecimenResult, kind: Kind) {
     if (!spec.svg || spec.missing.length || saving || state === "working") return;
     const id = ++active.current;
@@ -116,15 +128,29 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
     try {
       const f = await makeFile(spec, words, kind, { widthMm, paper });
       if (id !== active.current) return;
-      const link = document.createElement("a");
-      const url = URL.createObjectURL(f.blob);
-      link.href = url;
-      link.download = f.filename;
-      document.body.append(link);
-      link.click();
-      link.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 1500);
-      setStatus(formatMessage(t.downloadDone, {name:f.filename, size:Math.ceil(f.blob.size/1024) + " KB"}));
+      setStatus(triggerFile(f));
+    } catch {
+      if (id === active.current) setStatus(t.statusExportError);
+    } finally {
+      if (id === active.current) setSaving(false);
+    }
+  }
+
+  // One action per non-first style: builds and saves all three formats together.
+  async function saveAll(spec: SpecimenResult) {
+    if (!spec.svg || spec.missing.length || saving || state === "working") return;
+    const id = ++active.current;
+    setSaving(true);
+    setStatus(t.statusExporting);
+    try {
+      let last = "";
+      for (const kind of ["png", "svg", "pdf"] as const) {
+        if (kind === "pdf" && !fits(spec, { widthMm, paper })) continue;
+        const f = await makeFile(spec, words, kind, { widthMm, paper });
+        if (id !== active.current) return;
+        last = triggerFile(f);
+      }
+      if (id === active.current) setStatus(last);
     } catch {
       if (id === active.current) setStatus(t.statusExportError);
     } finally {
@@ -227,22 +253,25 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
                           {kind==="png"?t.exportPng:kind==="svg"?t.exportSvg:t.exportPdf}
                         </button>)}
                     </div>
-                  ) : (
-                    <details className="wb-dl">
-                      <summary>Download {label}</summary>
-                      <div className="wb-downloads">
-                        {(["png","svg","pdf"] as const).map(kind=>
-                          <button type="button" key={kind} className="btn btn-secondary"
-                            disabled={blocked || (kind === "pdf" && !printable)} onClick={()=>void save(card,kind)}>
-                            {kind==="png"?t.exportPng:kind==="svg"?t.exportSvg:t.exportPdf}
-                          </button>)}
-                      </div>
-                    </details>
-                  )}
+                  ) : null}
                 </figure>
               );
             })}
           </div>
+          {results.length > 1 && (
+            <details className="wb-more wb-export-more">
+              <summary>{t.exportOtherStyles}</summary>
+              <div className="wb-downloads">
+                {results.slice(1).map((card,si)=>(
+                  <button type="button" key={card.styleId} className="btn btn-secondary"
+                    disabled={saving || state === "working" || !card.svg || card.missing.length > 0}
+                    onClick={()=>void saveAll(card)}>
+                    {formatMessage(t.exportOne, {style: LETTERING_STYLES[si+1].sample})}
+                  </button>
+                ))}
+              </div>
+            </details>
+          )}
           {checks.length>0 && <ul className="export-checks ss-checks">{checks.map((check,i)=><li key={i}>{check}</li>)}</ul>}
           <p className="wb-measure">{t.calibrationCaption}</p>
         </div>

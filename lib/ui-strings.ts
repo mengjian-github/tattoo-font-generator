@@ -48,17 +48,18 @@ const primary = {
   exportSvg: "SVG",
   exportPdf: "PDF",
   exportGroup: "Export one format",
+  exportOtherStyles: "Download the other three styles",
+  exportOne: "{style}: PNG, SVG and PDF",
   exportNotReady: "Type your words first",
   trySample: "Try the sample: STAY BOLD",
   undoSample: "Restore my text",
   sampleInUse: "Sample restored",
 
   // Workbench states
-  statusLoadingFonts:
-    "Loading the four lettering styles (about 250 KB of font outlines)…",
+  statusLoadingFonts: "Loading the four lettering styles…",
   statusFontsError:
     "The lettering styles could not load. Check your connection and press an export button to retry.",
-  statusReady: "All four styles are ready. Everything renders and exports on your device.",
+  statusReady: "All four styles are ready.",
   statusExporting: "Building your print files on this device…",
   statusDone: "Files exported. Each export passed its self-check below.",
   statusExportError:
