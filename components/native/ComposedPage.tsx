@@ -109,7 +109,7 @@ export function ComposedPage({
               {section.body ? <p className="ss-tool-intro">{inline(section.body)}</p> : null}
               <SectionBody section={section} />
             </Section>
-          ) : section.id === "name-examples" ? (
+          ) : section.id === "names-and-quotes" ? (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
               <NameExamples section={section} />
             </Section>

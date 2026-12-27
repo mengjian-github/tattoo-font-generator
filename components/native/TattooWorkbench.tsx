@@ -6,6 +6,7 @@ import {
   type Kind, type Paper, type SpecimenResult,
 } from "@/lib/lettering";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
 
 type State = "idle" | "working" | "success" | "error";
 
@@ -125,6 +126,7 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
     const url = URL.createObjectURL(f.blob);
     link.href = url;
     link.download = f.filename;
+    track("export", { format: (f.filename.split(".").pop() || "file").toLowerCase() });
     document.body.append(link);
     link.click();
     link.remove();

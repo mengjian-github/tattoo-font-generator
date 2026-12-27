@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": "name-examples",
+      "id": "names-and-quotes",
       "title": "Cursive name examples you can edit and try",
       "body": "Real classic names that load straight into the cursive tattoo font generator workbench above — press a name, then redraw, mirror or switch units to see it at tattoo size.",
       "items": [
@@ -76,6 +76,48 @@
         {
           "title": "Eleanor",
           "body": "Capital E flourishes against narrow letters; confirm nothing clips at the canvas edge."
+        }
+      ]
+    },
+    {
+      "id": "date-layouts",
+      "title": "Date formats that read well as a tattoo",
+      "body": "The same lettering carries dates in a few standard layouts — load one into the workbench and judge the spacing at real width before you commit.",
+      "items": [
+        {
+          "title": "Roman numerals",
+          "body": "The classic date tattoo. Numerals carry no lowercase joins, so check the gaps between groups (day · month · year) stay even at 2 cm width."
+        },
+        {
+          "title": "Numeric with separators",
+          "body": "Formats like 06.14.2025 or 14-06-2025: separators are full glyphs in each style, so confirm dots or dashes render rather than fall back to boxes."
+        },
+        {
+          "title": "Written-out month",
+          "body": "Longest layout of the three — measure how many centimeters the full wording needs before it wraps or clips at the canvas edge."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the workbench works",
+      "body": "Four steps, all in the browser — nothing is uploaded anywhere.",
+      "items": [
+        {
+          "title": "1. Type your words",
+          "body": "Enter names, a date or a quote in the input. The workbench redraws as you edit."
+        },
+        {
+          "title": "2. Pick one of four styles",
+          "body": "Compare the four lettering directions side by side and select the one that fits."
+        },
+        {
+          "title": "3. Set width and units",
+          "body": "Enter the desired size in centimeters or inches, and mirror the lettering if you want a transfer-ready flip."
+        },
+        {
+          "title": "4. Export",
+          "body": "Download a transparent PNG, a path SVG, or an actual-size print PDF with the 100 mm calibration line."
         }
       ]
     },
@@ -179,6 +221,21 @@
         ],
         "lastCheckedAt": "2026-12-26"
       }
+    },
+    {
+      "id": "scale-and-mirror",
+      "title": "Size in cm or inches, mirror before you commit",
+      "body": "The workbench takes the physical size you already decided on, and mirrors the lettering the way a stencil transfer will show it.",
+      "items": [
+        {
+          "title": "Enter a width, not a zoom",
+          "body": "Type the lettering width in centimeters or inches and the PDF is placed at exactly that size on A4 or Letter paper, with the 100 mm line to verify the print."
+        },
+        {
+          "title": "Mirror for stencil placement",
+          "body": "Flip the lettering horizontally to check how it reads in reverse before transfer, and switch back with one click — the underlying outlines are untouched."
+        }
+      ]
     },
     {
       "id": "glyphs-and-licenses",
