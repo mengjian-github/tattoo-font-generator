@@ -8,7 +8,8 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-27 · 移除页头强制样式覆盖，按原免费首发方案修复纹身字体工作台，保留四种字体及现有渲染入口，输入后可重绘、镜像、切换单位，缺字时提示并清除旧结果。 — owner's words: "移除页头强制样式覆盖，按原免费首发方案修复纹身字体工作台，保留四种字体及现有渲染入口。输入后可重绘、镜像和切换单位，缺字提示并清除旧结果。" — examples, not rules: 四种字体; 重绘、镜像和切换单位; 缺字提示并清除旧结果 — why: 页头的强制覆盖破坏了原本可用的字体工作台，操作员要求按原方案恢复其功能与行为。 (from owner)
+- 2026-12-27 · 核验五组原例、透明 PNG、路径 SVG、实际尺寸 PDF 和校准线，并保留原登录、定价和验收要求。 — owner's words: "核验五组原例、透明 PNG、路径 SVG、实际尺寸 PDF 和校准线。保留原登录、定价和验收要求。" — examples, not rules: 五组原例; 透明 PNG; 路径 SVG; 实际尺寸 PDF — why: 这些是原方案的交付与验收内容，操作员要求在修复后逐一验证并不得改动登录与定价。 (from owner)
 
 ## Never do
 _(none yet)_
