@@ -27,14 +27,14 @@
   --accent-soft: #fbe4b1;
   --accent-line: #d18a06;
   --secondary: #14110c;
-  --secondary-ink: #fffdf8;
+  --secondary-ink: #14110c;
   --secondary-soft: #efe9df;
   --secondary-line: #4a4438;
   --background: #efa71c;
   --surface: #ffffff;
   --surface-alt: #fffdf8;
   --text: #14110c;
-  --text-muted: #5c5546;
+  --text-muted: color-mix(in srgb, var(--text) 76%, var(--background));
   --line: #e3dccb;
   --ok: #1c7a3a;
   --ok-ink: #ffffff;
