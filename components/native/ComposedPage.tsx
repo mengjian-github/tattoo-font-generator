@@ -74,7 +74,7 @@ export function ComposedPage({
       <main id="main">
         <Section id="page-hero" title={content.h1} level={1}>
           <p className="ss-lead">{inline(content.heroText)}</p>
-          {primaryCta ? (
+          {primaryCta && primaryCta.href !== "/" ? (
             <p className="ss-cta-row">
               <Link className="ss-btn ss-btn-primary" href={primaryCta.href}>
                 {primaryCta.label}
@@ -85,8 +85,9 @@ export function ComposedPage({
 
         {(content.sections ?? []).map((section) =>
           section.id === "tool" ? (
-            <Section key={section.id} id="workbench" title={section.title} lead={section.body}>
+            <Section key={section.id} id="workbench" title={section.title}>
               <TattooWorkbench s={strings} />
+              {section.body ? <p className="ss-tool-intro">{inline(section.body)}</p> : null}
               <SectionBody section={section} />
             </Section>
           ) : section.id === "faq" ? (
