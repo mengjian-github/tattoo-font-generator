@@ -240,6 +240,54 @@ async function storeContactMessage(request, env) {
   return apiJson({ ok: true, stored: true, id }, 200);
 }
 
+// POST /api/_site/events — the page kit (lib/shipsite-events.ts) reports
+// task_start, task_complete, export, export_start, next_step_click and
+// page_view here. One row per event in shipsite_events; a failure to store
+// never blocks the visitor, so it answers ok:false only when storage is
+// genuinely missing. No cleanup side effect: retention is the owner's call.
+// Server-only event names are written straight to D1 by the checkout route or
+// webhook (with "evs_" ids), never accepted from a browser POST.
+const SERVER_ONLY_EVENTS = new Set([
+  "purchase",
+  "refund",
+  "paid_task",
+  "checkout_started",
+  "checkout_completed",
+  "checkout_expired",
+  "payment_failed",
+]);
+
+async function storeEvent(request, env) {
+  const db = env.DB;
+  if (!db) return apiJson({ ok: false, error: "storage_unavailable" }, 503);
+  let payload;
+  try { payload = await request.json(); } catch { return apiJson({ ok: false, error: "invalid_json" }, 400); }
+  const name = typeof payload?.name === "string" ? payload.name.trim() : "";
+  if (!/^[a-z][a-z0-9_]{1,39}$/.test(name) || SERVER_ONLY_EVENTS.has(name)) {
+    return apiJson({ ok: false, error: "invalid_event_name" }, 400);
+  }
+  const rawPath = typeof payload?.path === "string" ? payload.path.slice(0, 500) : "/";
+  const path = rawPath.split("?")[0].split("#")[0] || "/";
+  const props = { ...(payload?.props && typeof payload.props === "object" && !Array.isArray(payload.props) ? payload.props : {}) };
+  const sid = typeof payload?.sid === "string" && payload.sid ? payload.sid.slice(0, 64) : null;
+  if (request.headers.get("x-shipsite-probe") === "1" || request.headers.get("x-shipsite-qa-visit")) {
+    props.probe = 1;
+  }
+  if (!sid) delete props.attempt_id;
+  delete props.site_version_id_override;
+  const occurredAt = new Date().toISOString();
+  const idBytes = crypto.getRandomValues(new Uint8Array(8));
+  const id = "evt_" + Array.from(idBytes).map((b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    await db.prepare(
+      "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(id, name, path, JSON.stringify(props), occurredAt, sid).run();
+  } catch {
+    return apiJson({ ok: false, error: "storage_unavailable" }, 503);
+  }
+  return apiJson({ ok: true, stored: true, id }, 200);
+}
+
 // Fallback Google handlers, run only when handleShipsiteAuth returned null
 // (the platform bridge pair is unbound on this environment). They keep the
 // legacy shape of the routes honest without inventing a new OAuth flow: no
@@ -496,6 +544,7 @@ async function handleApi(request, env) {
   if (pathname === "/api/contact" && request.method === "POST") return storeContactMessage(request, env);
   if (pathname === "/api/_site/contact" && request.method === "POST") return storeContactMessage(request, env);
   if (pathname === "/api/support-message" && request.method === "POST") return storeContactMessage(request, env);
+  if (pathname === "/api/_site/events" && request.method === "POST") return storeEvent(request, env);
   return apiJson({ error: "not_found" }, 404);
 }
 
