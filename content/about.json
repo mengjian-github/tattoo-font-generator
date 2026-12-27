@@ -1,0 +1,50 @@
+{
+  "title": "About Tattoo Font Generator – What It Does & Who It's For",
+  "description": "What Tattoo Font Generator does: compare script, blackletter, serif and traditional lettering in your browser and export PNG, SVG or print-ready PDF.",
+  "h1": "About Tattoo Font Generator",
+  "heroText": "Tattoo Font Generator is a free online tattoo lettering preview and export tool that runs entirely in your browser. There is no account to create, no software to install and nothing to pay.",
+  "ctas": [
+    {
+      "label": "Try the lettering tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "One line of text, four lettering styles",
+      "body": "Type your words once and compare them side by side in four real tattoo lettering styles: flowing script, Old English blackletter, fine serif and bold traditional. Controls for size, spacing, arc, alignment, invert and mirror let you adjust the lettering before exporting it."
+    },
+    {
+      "id": "privacy",
+      "title": "Your text stays in your browser",
+      "body": "Your text and exports are processed locally on your device. Nothing you type or export is uploaded to a server. For the full details, read the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "exports",
+      "title": "Files made for reference and measurement",
+      "body": "Export a transparent 300 DPI PNG, a standalone path SVG with no font dependencies, or a print-ready PDF. The PDF is laid out at the width you choose in centimeters or inches and includes a 100 mm calibration line and guidance to print at 100% so you can check the result on paper."
+    },
+    {
+      "id": "real-glyphs",
+      "title": "Real glyphs, not copy-paste lettering",
+      "body": "The styles are drawn from real, licensed font outlines rather than Unicode look-alikes. If a style does not contain a character in your text, the tool flags it instead of silently substituting another glyph."
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "For people planning a tattoo",
+      "body": "Tattoo Font Generator is for people deciding on lettering — often for a first tattoo — who want to preview a name, quote or date, compare how it looks across styles and hand a measurable printout to their tattoo artist."
+    },
+    {
+      "id": "what-it-is-not",
+      "title": "What it is not",
+      "body": "This is not a font download library and not an AI tattoo design generator. It only turns your words into comparable, printable lettering references; it does not draw custom artwork, book appointments or replace your tattoo artist's advice."
+    },
+    {
+      "id": "next-steps",
+      "title": "Put your words into the workbench",
+      "body": "Start typing on the [homepage workbench](/) to compare your lettering and prepare a reference for your artist. For questions or export help, use the [support page](/support/), which also gives you a way to reach the independent site owner. The purpose is simple: see your words clearly before making them permanent, and give your artist a reference you can measure."
+    }
+  ]
+}

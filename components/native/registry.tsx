@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import type { Route, SiteConfig } from "../../lib/site-config";
 import type { PageContent } from "../../lib/content";
 import {
+  AboutPage,
   CookiesPage,
   ContactPage,
   HomePage,
@@ -45,4 +46,5 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/about/": AboutPage,
 };

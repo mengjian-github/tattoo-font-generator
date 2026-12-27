@@ -181,6 +181,17 @@
       "copyContractRef": "copy:67e24d5450d10796a81bd1690cbf97c8982dc2a19542812e184abaac7f0bc887",
       "verdict": "not_applicable",
       "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Tattoo Font Generator – What It Does & Who It's For",
+      "description": "What Tattoo Font Generator does: compare script, blackletter, serif and traditional lettering in your browser and export PNG, SVG or print-ready PDF.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-27",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -191,6 +202,10 @@
     {
       "label": "Support",
       "href": "/support/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
@@ -1304,6 +1319,7 @@
   ],
   "footerNote": "Tattoo Font Generator is an independent, free browser tool and is not affiliated with the typeface designers or brands it names. Exports are lettering references for you and your tattoo artist, not tattooing or medical advice.",
   "attribution": false,
+  "contactEmail": "hello@tattoo-font-generator.net",
   "analyticsTags": {
     "ga4": "G-XBN34EFTQ6",
     "clarity": "zy32ew6x4s",
