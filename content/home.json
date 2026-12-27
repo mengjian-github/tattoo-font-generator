@@ -14,7 +14,7 @@
     {
       "id": "tool",
       "title": "Your lettering workbench",
-      "body": "Start from the editable sample or replace it with your own words; four cards redraw once their fonts load. Your words are rendered locally in your browser and are not uploaded for processing. More answers: [common lettering questions](#faq).",
+      "body": "Rendered locally in your browser — your words are never uploaded. More answers: [common lettering questions](#faq).",
       "items": []
     },
     {
@@ -37,63 +37,6 @@
         {
           "title": "Bold traditional type",
           "body": "Heavy, steady stems give bold traditional lettering strong contrast against skin. It can anchor a short motto or surname without delicate ornamental details."
-        }
-      ]
-    },
-    {
-      "id": "names-and-quotes",
-      "title": "Setting names and short quotes",
-      "body": "Typography changes how a personal line feels before anyone reads its meaning. A few small checks prevent surprises on paper and skin.",
-      "items": [
-        {
-          "title": "Test capitalization",
-          "body": "ALL CAPS creates even height and firm presence, while Initial Capitals let ascenders and descenders form a varied silhouette. Compare both by editing case."
-        },
-        {
-          "title": "Watch apostrophes and dashes",
-          "body": "A possessive name such as James’s or a dedication with a hyphen depends on punctuation glyphs. Confirm each mark appears in the chosen style."
-        }
-      ]
-    },
-    {
-      "id": "date-layouts",
-      "title": "Dates, numerals and Roman characters",
-      "body": "A date looks compact in digits and much wider when spelled with Roman characters. Preview the exact string you intend to hand over.",
-      "items": [
-        {
-          "title": "Check separators",
-          "body": "Periods, hyphens, slashes and middle dots occupy different widths in each font. Make sure the separator you typed is present and visually balanced."
-        },
-        {
-          "title": "Type Roman characters directly",
-          "body": "To preview a roman numerals date layout such as XIV·II·MMXXV, enter those letters yourself; the workbench renders your text without altering the date."
-        }
-      ]
-    },
-    {
-      "id": "how-it-works",
-      "title": "From words to a verified file",
-      "body": "The sequence below keeps spelling, glyph support, physical width and file format in the right order, so an export never hides an unresolved preview problem.",
-      "steps": [
-        {
-          "title": "Enter the exact wording",
-          "body": "Type over the editable sample with the final spelling, capitalization and punctuation."
-        },
-        {
-          "title": "Let the bundled fonts finish loading",
-          "body": "Each specimen is drawn only after its local font file is ready for outline rendering."
-        },
-        {
-          "title": "Adjust size, spacing and orientation",
-          "body": "Set the scale of the lettering and the air between letters, then apply mirroring only when you need a reversed transfer reference."
-        },
-        {
-          "title": "Resolve glyph warnings first",
-          "body": "Before exporting, read any missing-character notice and check the affected positions in the sample."
-        },
-        {
-          "title": "Choose the format for its next use",
-          "body": "Pick PNG for a quick visual reference with a clear background, SVG for clean vector outlines in compatible artwork software, or PDF when physical print width matters."
         }
       ]
     },
@@ -167,25 +110,6 @@
         ],
         "lastCheckedAt": "2026-12-26"
       }
-    },
-    {
-      "id": "scale-and-mirror",
-      "title": "Physical size, placement and mirror checks",
-      "body": "Screen zoom and paper size answer different questions. Treat the printed sheet as a placement conversation with your artist, not a final stencil instruction.",
-      "items": [
-        {
-          "title": "Decide width before height",
-          "body": "Set the full lettering width for the body area you have in mind. Narrower widths reduce letter height too, which can make counters and fine strokes close up."
-        },
-        {
-          "title": "Make a paper cutout",
-          "body": "Cut around the printed words and hold the paper lightly in position with relaxed posture. A flat phone image cannot show how a curve wraps around an arm or ribs."
-        },
-        {
-          "title": "Mirror only for the right step",
-          "body": "Mirroring reverses the complete word image for transfer workflows that expect a reversed reference. Keep an unmirrored copy beside it so spelling remains easy to verify."
-        }
-      ]
     },
     {
       "id": "glyphs-and-licenses",
@@ -271,6 +195,10 @@
     {
       "question": "Are the fonts safe to use in exported documents?",
       "answer": "Only locally bundled fonts with embedding and document-use permission are included, with author and license attribution recorded. Licenses such as the SIL Open Font License permit font embedding and documents created with the fonts, while placing separate conditions on redistributing or selling the font software itself."
+    },
+    {
+      "question": "Can I set a date as Roman numerals and mirror the design for transfer paper?",
+      "answer": "Yes. Type the numerals as ordinary text (for example IV·XX·MMXXVI) and every style renders them; if a numeral glyph is missing you get a warning rather than a lookalike letter. The Mirror switch flips the lettering horizontally so you can print the PDF or PNG onto tattoo transfer paper and place it the right way round on skin."
     }
   ],
   "schema": {
