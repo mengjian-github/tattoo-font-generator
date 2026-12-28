@@ -31,3 +31,7 @@ export function CookiesPage(props: NativeRouteProps) {
 export function AboutPage(props: NativeRouteProps) {
   return <ComposedPage {...props} />;
 }
+
+export function RomanNumeralDatePage(props: NativeRouteProps) {
+  return <ComposedPage {...props} />;
+}

@@ -7,6 +7,7 @@ import {
   ContactPage,
   HomePage,
   PrivacyPage,
+  RomanNumeralDatePage,
   SupportPage,
   TermsPage,
 } from "./pages";
@@ -47,4 +48,5 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/about/": AboutPage,
+  "/roman-numeral-tattoo-date/": RomanNumeralDatePage,
 };

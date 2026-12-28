@@ -1,0 +1,152 @@
+{
+  "title": "Roman Numeral Tattoo Date: Formats & Conversion Tables",
+  "description": "Learn standard Roman numeral date formats for tattoos, with reference tables for days 1–31 and years 1985–2026, plus copyable examples to try in four fonts.",
+  "h1": "Roman Numeral Tattoo Date: Formats, Tables and Examples",
+  "heroText": "Use this written conversion reference to turn a calendar date into Roman numerals, then paste the numeral string into the workbench on the homepage to compare it across four styles. The lookup tables below give you the day, month and year groups, and the copyable examples show both common orders.",
+  "ctas": [
+    {
+      "label": "Open the lettering workbench",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "reference-not-date-tool",
+      "title": "A written conversion reference, not a date-input tool",
+      "body": "This page is a written conversion reference, not a date-input tool. It does not ask you to pick a date from a calendar and it does not convert a date on its own. You look up the day, month and year in the tables below, assemble the Roman numeral string yourself, and then type or paste that string into the lettering workbench on the homepage. The workbench takes lettering text directly, so the date is simply text in the input field. Because the order and punctuation are part of what you type, you control how the three groups read before the tool sets them in type. That difference matters: the tables are the lookup, the homepage workbench is the place where the string becomes lettering, and your chosen separator is a character you need to test rather than a formatting option the page applies for you.",
+      "items": [
+        {
+          "title": "Worked example: 14 February 1990",
+          "body": "Input: 14 February 1990. Look up day 14, month 2 and year 1990 in the tables below: XIV, II and MCMXC. Assemble them in day.month.year order with periods to get XIV.II.MCMXC. Check the output against the lookup: XIV is 14, II is 2 and MCMXC is 1990, so the string carries the same date. Paste XIV.II.MCMXC into the workbench input and compare the result in all four styles. This example is editable: change the order, switch the separator or add spacing between the day, month and year groups in the workbench, then compare again. Limitations: the exercise converts the date only; it does not change the order you choose, and a separator can fail in a style that lacks that glyph. Troubleshooting: a box or blank where the separator should be means the separator or style needs to change before export; the glyph check later on this page explains what to look for."
+        },
+        {
+          "title": "What to check before you paste",
+          "body": "Read each group back against the tables before leaving this page. A swapped day and month produces a different date even when every Roman numeral is valid. Confirm that the separator you typed is the one you intend to test, because a period, a middle dot and a slash are separate characters with separate glyph coverage. If a group is shorter or longer than expected, re-check the lookup rather than adding spacing to hide the difference; spacing is adjusted in the workbench after the string is correct."
+        },
+        {
+          "title": "Why the page does not pick a date for you",
+          "body": "A date picker would hide the conversion and leave you with a string you did not check. This reference keeps the lookup visible so you can verify each group against the tables and see exactly where a separator or order change happens. It also keeps the page separate from the homepage workbench: the tables are for reading and copying, while the workbench is for comparing the finished string in the four styles and preparing an export."
+        }
+      ]
+    },
+    {
+      "id": "date-orders-and-separators",
+      "title": "Two common orders and the separator choice",
+      "body": "Tattoo dates usually appear in one of two orders. Day.month.year puts the day first, then the month, then the year: 14 February 1990 becomes XIV.II.MCMXC. Month/day/year puts the month first, then the day, then the year: the same date becomes II/XIV/MCMXC. Neither order changes the date; it only changes the reading sequence. Pick the order that matches how you write dates and how you want the tattoo to read. Common separators include a period, a middle dot and a slash. The separator is also your choice. A period gives XIV.II.MCMXC, a middle dot gives XIV·II·MCMXC, and a slash gives XIV/II/MCMXC. Keep the same separator between all three groups so the groups stay clear. The tables below are neutral about order: they list each day, month and year independently, so the same lookup works with either sequence.",
+      "items": [
+        {
+          "title": "Day first or month first?",
+          "body": "Day.month.year is compact and reads from day to year; month/day/year puts the month first and then the day. Because the numerals are Roman rather than Arabic, the order is less obvious at a glance, so decide on the convention before comparing styles. If the date could be misread, a consistent separator and clear spacing between groups help more than changing the date itself."
+        },
+        {
+          "title": "Separators are characters, not spaces",
+          "body": "A period, middle dot or slash is a punctuation glyph. Spaces between groups are layout, not punctuation. The workbench lets you adjust spacing after the string is entered, so do not use extra spaces to stand in for a missing separator. If you want a clean break between day, month and year, type the punctuation you want and adjust the gaps in the tool."
+        },
+        {
+          "title": "Keep the original date beside the string",
+          "body": "Write the calendar date somewhere visible while you assemble the Roman numerals. When you switch from day.month.year to month/day/year, the first two groups trade places; keeping the original date in front of you makes that swap deliberate. This is also useful when you copy an example from this page and edit it for your own date."
+        }
+      ]
+    },
+    {
+      "id": "conversion-tables",
+      "title": "Conversion tables for days, months and years",
+      "body": "Use these tables to look up each part of the date. The day table covers 1–31, the month table covers 1–12, and the year table covers 1985–2026. Read across the row to find the Roman numeral for the number you need. Assemble the three values in your chosen order and with your chosen separator. The tables do not imply an order; they are a lookup for the three groups. If you need a day, month or year that is not listed, do not guess from a nearby row; convert that group separately and check it before assembling.",
+      "items": [
+        {
+          "title": "Days 1–31",
+          "body": "1 = I; 2 = II; 3 = III; 4 = IV; 5 = V; 6 = VI; 7 = VII; 8 = VIII; 9 = IX; 10 = X; 11 = XI; 12 = XII; 13 = XIII; 14 = XIV; 15 = XV; 16 = XVI; 17 = XVII; 18 = XVIII; 19 = XIX; 20 = XX; 21 = XXI; 22 = XXII; 23 = XXIII; 24 = XXIV; 25 = XXV; 26 = XXVI; 27 = XXVII; 28 = XXVIII; 29 = XXIX; 30 = XXX; 31 = XXXI."
+        },
+        {
+          "title": "Months 1–12",
+          "body": "1 = I; 2 = II; 3 = III; 4 = IV; 5 = V; 6 = VI; 7 = VII; 8 = VIII; 9 = IX; 10 = X; 11 = XI; 12 = XII."
+        },
+        {
+          "title": "Years 1985–2026",
+          "body": "1985 = MCMLXXXV; 1986 = MCMLXXXVI; 1987 = MCMLXXXVII; 1988 = MCMLXXXVIII; 1989 = MCMLXXXIX; 1990 = MCMXC; 1991 = MCMXCI; 1992 = MCMXCII; 1993 = MCMXCIII; 1994 = MCMXCIV; 1995 = MCMXCV; 1996 = MCMXCVI; 1997 = MCMXCVII; 1998 = MCMXCVIII; 1999 = MCMXCIX; 2000 = MM; 2001 = MMI; 2002 = MMII; 2003 = MMIII; 2004 = MMIV; 2005 = MMV; 2006 = MMVI; 2007 = MMVII; 2008 = MMVIII; 2009 = MMIX; 2010 = MMX; 2011 = MMXI; 2012 = MMXII; 2013 = MMXIII; 2014 = MMXIV; 2015 = MMXV; 2016 = MMXVI; 2017 = MMXVII; 2018 = MMXVIII; 2019 = MMXIX; 2020 = MMXX; 2021 = MMXXI; 2022 = MMXXII; 2023 = MMXXIII; 2024 = MMXXIV; 2025 = MMXXV; 2026 = MMXXVI."
+        }
+      ]
+    },
+    {
+      "id": "copyable-examples",
+      "title": "Copyable example strings in both orders",
+      "body": "These strings are ready to copy into the lettering field. The first row uses day.month.year with periods; the second uses month/day/year with slashes. For 7 April 1985, day.month.year is VII/IV/MCMLXXXV; if you write month first, use IV/VII/MCMLXXXV. Keep the date you start with fixed and change only the order or separator. If you test a middle dot, remember that it is a different character from a period and needs the same glyph check as any other separator.",
+      "items": [
+        {
+          "title": "14 February 1990",
+          "body": "Day.month.year, period separator: XIV.II.MCMXC. Month/day/year, slash separator: II/XIV/MCMXC. Middle-dot test string: XIV·II·MCMXC."
+        },
+        {
+          "title": "7 April 1985",
+          "body": "Day.month.year, slash separator: VII/IV/MCMLXXXV. Month/day/year, slash separator: IV/VII/MCMLXXXV. Middle-dot test string: VII·IV·MCMLXXXV."
+        },
+        {
+          "title": "Editing an example for your own date",
+          "body": "Replace one group at a time and read it back against the tables. If you change the year, leave the day and month groups in place until the new year is confirmed; if you change the order, rewrite all three groups rather than moving one group in isolation. This keeps the date from drifting while you edit."
+        }
+      ]
+    },
+    {
+      "id": "paste-and-compare",
+      "title": "Paste the numerals into the workbench",
+      "body": "Open the [homepage workbench](/) and paste the numeral string into the lettering field. Compare the date across the four styles, then adjust the spacing between the day, month and year groups until the hierarchy reads clearly. If you change the order or separator, paste the new string and compare again rather than editing only one style's preview.",
+      "items": [
+        {
+          "title": "Compare all four styles",
+          "body": "Look at how the same numeral string sets in each style. The year group is usually the longest, so watch whether it overpowers the day and month. Adjust spacing between groups, not the numeral characters, to fix balance."
+        },
+        {
+          "title": "What to do if the preview looks wrong",
+          "body": "First check the string against the tables, then check the separator in each style. If only one style shows a box or a gap, the issue is glyph coverage in that style rather than the date itself. Change the separator or choose a style that renders the character, and continue comparing."
+        },
+        {
+          "title": "Keep the date readable while spacing",
+          "body": "Spacing changes the rhythm of the line, not the date. If a group starts to look attached to its neighbour, increase the gap between groups; if the line feels loose, reduce it. Do not remove the separator to tighten the layout, because that makes the three groups harder to distinguish."
+        }
+      ]
+    },
+    {
+      "id": "glyph-check",
+      "title": "Glyph check before you commit",
+      "body": "The numerals use only the characters I, V, X, L, C, D and M. Those seven letters are the building blocks of Roman numerals. The separator is punctuation, and punctuation coverage varies by style. Test your chosen separator in each of the four styles and look for missing-glyph boxes, blank gaps or fallback shapes. Do not assume that every style includes your chosen punctuation; verify the actual character you plan to use. If a style cannot render the separator, choose a different separator or style. For missing-glyph help and the settings to include in a report, see the [support page](/support/).",
+      "items": [
+        {
+          "title": "Test the exact character",
+          "body": "A period, a middle dot and a slash are different characters, so a style that renders one may not render another. Type the exact separator you want, in the exact order you want, and check every style rather than assuming the preview will fall back cleanly."
+        },
+        {
+          "title": "What a missing glyph looks like",
+          "body": "A missing glyph often appears as an empty rectangle, a box with a cross or a question mark inside a box. A blank space where punctuation should be is also a failure. Do not export a string with a visible missing-glyph box; change the separator, the style or both, and re-check."
+        },
+        {
+          "title": "Check the whole date, not only the separator",
+          "body": "Look at all three groups after the separator passes. A style that renders the separator may still show a weak or mismatched letterform at small sizes. Review the complete string in the workbench before moving on to the size check."
+        }
+      ]
+    },
+    {
+      "id": "size-and-export-check",
+      "title": "Size check, mirroring and export",
+      "body": "Once the date reads correctly, set the intended width in centimetres or inches in the workbench. Review the spacing between the day, month and year groups at that real size, not only on the zoomed-in screen. Check that the separator is still visible and that no group looks crowded or detached. When the layout is right, mirror the lettering for transfer paper if you need a transfer, then export once the date reads correctly. Re-check the exported file before you send it to a tattoo artist or print it: the date should still read in the intended order, the separator should be present, and the width should match what you set.",
+      "items": [
+        {
+          "title": "Width in cm or in",
+          "body": "Set the width value in the unit you actually use for the tattoo. A width typed in inches should not be treated as millimetres or as a screen dimension. Review the spacing at that width before mirroring or exporting."
+        },
+        {
+          "title": "Mirror only the transfer copy",
+          "body": "Mirroring reverses the lettering for transfer paper. Keep a non-mirrored copy for reading and checking the date. If you export the mirrored file, make sure the export is the one you intend to use for the transfer and not the file you keep as the visual reference."
+        },
+        {
+          "title": "Export formats",
+          "body": "The workbench exports a transparent PNG, a path SVG and an actual-size PDF. Use the transparent PNG for sharing, the path SVG when the lettering needs to scale as vector paths, and the actual-size PDF when the next step is printing at the width you set. Before sending any of them, re-check the order, separator and width."
+        },
+        {
+          "title": "Print and transfer check",
+          "body": "If you print the actual-size PDF, measure the printed width against the value you set before treating the print as final. For a transfer, confirm that the mirrored copy and the non-mirrored reference carry the same date. A quick read-through of the three groups catches a separator that disappeared in export or a year group that shifted."
+        }
+      ]
+    }
+  ]
+}

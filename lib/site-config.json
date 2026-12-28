@@ -192,6 +192,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-27",
       "canonical": "/about/"
+    },
+    {
+      "path": "/roman-numeral-tattoo-date/",
+      "contentKey": "roman-numeral-tattoo-date",
+      "role": "article",
+      "title": "Roman Numeral Tattoo Date: Formats & Conversion Tables",
+      "description": "Learn standard Roman numeral date formats for tattoos, with reference tables for days 1–31 and years 1985–2026, plus copyable examples to try in four fonts.",
+      "index": true,
+      "navLabel": "Roman Numeral Dates",
+      "lastModified": "2026-12-28",
+      "canonical": "/roman-numeral-tattoo-date/"
     }
   ],
   "nav": [
@@ -206,6 +217,10 @@
     {
       "label": "About",
       "href": "/about/"
+    },
+    {
+      "label": "Roman Numeral Dates",
+      "href": "/roman-numeral-tattoo-date/"
     }
   ],
   "navGroups": [],
@@ -1292,6 +1307,10 @@
         {
           "label": "Support",
           "href": "/support/"
+        },
+        {
+          "label": "Roman Numeral Dates",
+          "href": "/roman-numeral-tattoo-date/"
         },
         {
           "label": "Contact",
