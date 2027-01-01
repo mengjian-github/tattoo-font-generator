@@ -2,7 +2,7 @@
   "title": "Roman Numeral Tattoo Date: Formats & Conversion Tables",
   "description": "Learn standard Roman numeral date formats for tattoos, with reference tables for days 1–31 and years 1985–2026, plus copyable examples to try in four fonts.",
   "h1": "Roman Numeral Tattoo Date: Formats, Tables and Examples",
-  "heroText": "Use this written conversion reference to turn a calendar date into Roman numerals, then paste the numeral string into the workbench on the homepage to compare it across four styles. The lookup tables below give you the day, month and year groups, and the copyable examples show both common orders.",
+  "heroText": "For 14 February 1990, a day-first Roman numeral tattoo date is XIV.II.MCMXC. Find your own day, month and year in the tables, read the result back and try it in four lettering styles.",
   "ctas": [
     {
       "label": "Open the lettering workbench",
@@ -13,46 +13,46 @@
   "sections": [
     {
       "id": "reference-not-date-tool",
-      "title": "A written conversion reference, not a date-input tool",
-      "body": "This page is a written conversion reference, not a date-input tool. It does not ask you to pick a date from a calendar and it does not convert a date on its own. You look up the day, month and year in the tables below, assemble the Roman numeral string yourself, and then type or paste that string into the lettering workbench on the homepage. The workbench takes lettering text directly, so the date is simply text in the input field. Because the order and punctuation are part of what you type, you control how the three groups read before the tool sets them in type. That difference matters: the tables are the lookup, the homepage workbench is the place where the string becomes lettering, and your chosen separator is a character you need to test rather than a formatting option the page applies for you.",
+      "title": "Turn a calendar date into three groups you can check",
+      "body": "Start by writing the month in words. Choose whether you want the day or the month first, then convert each number separately. This page gives you a written reference and copyable examples. The lettering workbench on the homepage previews the text you enter.",
       "items": [
         {
-          "title": "Worked example: 14 February 1990",
-          "body": "Input: 14 February 1990. Look up day 14, month 2 and year 1990 in the tables below: XIV, II and MCMXC. Assemble them in day.month.year order with periods to get XIV.II.MCMXC. Check the output against the lookup: XIV is 14, II is 2 and MCMXC is 1990, so the string carries the same date. Paste XIV.II.MCMXC into the workbench input and compare the result in all four styles. This example is editable: change the order, switch the separator or add spacing between the day, month and year groups in the workbench, then compare again. Limitations: the exercise converts the date only; it does not change the order you choose, and a separator can fail in a style that lacks that glyph. Troubleshooting: a box or blank where the separator should be means the separator or style needs to change before export; the glyph check later on this page explains what to look for."
+          "title": "Work through 14 February 1990",
+          "body": "For a Roman numeral tattoo date written day first, look up the day 14 and write XIV. February is the second month, so the middle group is II. For the year, split 1990 into 1000, 900 and 90. Their forms are M, CM and XC. Join those three parts to make MCMXC. Put a period between the date groups and you get XIV.II.MCMXC. Cover the calendar date and read the numerals back. You should recover the fourteenth day of the second month in 1990."
         },
         {
-          "title": "What to check before you paste",
-          "body": "Read each group back against the tables before leaving this page. A swapped day and month produces a different date even when every Roman numeral is valid. Confirm that the separator you typed is the one you intend to test, because a period, a middle dot and a slash are separate characters with separate glyph coverage. If a group is shorter or longer than expected, re-check the lookup rather than adding spacing to hide the difference; spacing is adjusted in the workbench after the string is correct."
+          "title": "Check the original before converting",
+          "body": "If the starting point is an old note that says 04/07/1985, find out whether the writer meant the fourth of July or the seventh of April. Both can be real dates. The numerals cannot settle that question. Keep a copy of the date with the month spelled out beside your Roman numeral tattoo date until you have reviewed the final lettering."
         },
         {
-          "title": "Why the page does not pick a date for you",
-          "body": "A date picker would hide the conversion and leave you with a string you did not check. This reference keeps the lookup visible so you can verify each group against the tables and see exactly where a separator or order change happens. It also keeps the page separate from the homepage workbench: the tables are for reading and copying, while the workbench is for comparing the finished string in the four styles and preparing an export."
+          "title": "Check the calendar as well as the symbols",
+          "body": "A list of days through 31 gives you individual numbers. It cannot tell you which month has a thirty-first day. For a useful contrast, XXIX.II.MMXXIV represents 29 February 2024, a leap day. Keeping the same first two groups and changing the year to MMXXIII produces a date that did not occur. A lettering preview can still display it."
         }
       ]
     },
     {
       "id": "date-orders-and-separators",
-      "title": "Two common orders and the separator choice",
-      "body": "Tattoo dates usually appear in one of two orders. Day.month.year puts the day first, then the month, then the year: 14 February 1990 becomes XIV.II.MCMXC. Month/day/year puts the month first, then the day, then the year: the same date becomes II/XIV/MCMXC. Neither order changes the date; it only changes the reading sequence. Pick the order that matches how you write dates and how you want the tattoo to read. Common separators include a period, a middle dot and a slash. The separator is also your choice. A period gives XIV.II.MCMXC, a middle dot gives XIV·II·MCMXC, and a slash gives XIV/II/MCMXC. Keep the same separator between all three groups so the groups stay clear. The tables below are neutral about order: they list each day, month and year independently, so the same lookup works with either sequence.",
+      "title": "Day first or month first?",
+      "body": "The order carries meaning. Periods, slashes and spaces separate groups visually, but the reader still needs to know which group represents the month. Try one Roman numeral tattoo date in both orders before deciding which line you want to keep.",
       "items": [
         {
-          "title": "Day first or month first?",
-          "body": "Day.month.year is compact and reads from day to year; month/day/year puts the month first and then the day. Because the numerals are Roman rather than Arabic, the order is less obvious at a glance, so decide on the convention before comparing styles. If the date could be misread, a consistent separator and clear spacing between groups help more than changing the date itself."
+          "title": "Compare 7 April with 4 July",
+          "body": "VII.IV.MCMLXXXV means 7 April 1985 if the first group is the day. It means 4 July 1985 if the first group is the month. Write the order in the message you give your artist. A label such as “7 April 1985, day first” resolves the question without changing the artwork."
         },
         {
-          "title": "Separators are characters, not spaces",
-          "body": "A period, middle dot or slash is a punctuation glyph. Spaces between groups are layout, not punctuation. The workbench lets you adjust spacing after the string is entered, so do not use extra spaces to stand in for a missing separator. If you want a clean break between day, month and year, type the punctuation you want and adjust the gaps in the tool."
+          "title": "Choose a separator at the final size",
+          "body": "For a Roman numeral tattoo date with several narrow strokes, compare VII.IV.MCMLXXXV with VII / IV / MCMLXXXV. The slashes make strong diagonals, while the periods take less space. Print both samples at the same overall width. The wider dividers leave less room for the shapes of the letters, so check the year again after changing the punctuation."
         },
         {
-          "title": "Keep the original date beside the string",
-          "body": "Write the calendar date somewhere visible while you assemble the Roman numerals. When you switch from day.month.year to month/day/year, the first two groups trade places; keeping the original date in front of you makes that swap deliberate. This is also useful when you copy an example from this page and edit it for your own date."
+          "title": "Keep the full year while deciding",
+          "body": "A two-digit ending can become ambiguous years later. A full year also gives the piece a distinct visual rhythm. Compare MCMXC with MMXXIV. One has a cluster of curved letters in the middle. The other ends in a narrow I beside a V. Those differences matter when you place the line next to an existing design."
         }
       ]
     },
     {
       "id": "conversion-tables",
-      "title": "Conversion tables for days, months and years",
-      "body": "Use these tables to look up each part of the date. The day table covers 1–31, the month table covers 1–12, and the year table covers 1985–2026. Read across the row to find the Roman numeral for the number you need. Assemble the three values in your chosen order and with your chosen separator. The tables do not imply an order; they are a lookup for the three groups. If you need a day, month or year that is not listed, do not guess from a nearby row; convert that group separately and check it before assembling.",
+      "title": "Look up the day, the month and the year",
+      "body": "Use the day and month tables separately, even when they contain the same number. The year list covers 1985 through 2026. If you are making a Roman numeral tattoo date outside that range, work with the place values in the next section and check the complete year independently before sharing the result.",
       "items": [
         {
           "title": "Days 1–31",
@@ -69,82 +69,116 @@
       ]
     },
     {
+      "id": "outside-the-table",
+      "title": "Build a year outside the printed range",
+      "body": "Write the number of thousands, hundreds, tens and ones. Skip any place that contains zero. These examples show why leaving a place empty is different from dropping the end of a year.",
+      "items": [
+        {
+          "title": "A year with a zero in the middle",
+          "body": "Take 1904. Write M for 1000 and CM for 900. There are no tens to add. The final four is IV, giving MCMIV. In a day-first Roman numeral tattoo date for 5 October 1904, the complete line is V.X.MCMIV. Check that the I before the final V really belongs to the year."
+        },
+        {
+          "title": "A year with a long ending",
+          "body": "For 1978, the parts are M, CM, LXX and VIII. Together they read MCMLXXVIII. The ending has three short strokes after V. Count them on paper, then count them again in the lettering style you like. Losing the last stroke would change the year to 1977."
+        },
+        {
+          "title": "A date with a very short year",
+          "body": "The year 2000 reads MM. For 1 January 2000 the complete day-first line is I.I.MM. Resist the temptation to add extra I characters to make the columns look even. Try a little more space between the three groups instead. The number of characters is part of the date."
+        }
+      ]
+    },
+    {
       "id": "copyable-examples",
-      "title": "Copyable example strings in both orders",
-      "body": "These strings are ready to copy into the lettering field. The first row uses day.month.year with periods; the second uses month/day/year with slashes. For 7 April 1985, day.month.year is VII/IV/MCMLXXXV; if you write month first, use IV/VII/MCMLXXXV. Keep the date you start with fixed and change only the order or separator. If you test a middle dot, remember that it is a different character from a period and needs the same glyph check as any other separator.",
+      "title": "Copy a complete example and change one group at a time",
+      "body": "Here are three starting points to try in the lettering field. Copy just the sequence. Keep the date in words as a separate note so you can compare it with the finished image.",
       "items": [
         {
           "title": "14 February 1990",
-          "body": "Day.month.year, period separator: XIV.II.MCMXC. Month/day/year, slash separator: II/XIV/MCMXC. Middle-dot test string: XIV·II·MCMXC."
+          "body": "Day first gives XIV.II.MCMXC. Month first gives II/XIV/MCMXC. To test a smaller separator without changing the order, try XIV·II·MCMXC. Look for both dots in the result. A style may have the ordinary period and lack the raised middle dot."
         },
         {
           "title": "7 April 1985",
-          "body": "Day.month.year, slash separator: VII/IV/MCMLXXXV. Month/day/year, slash separator: IV/VII/MCMLXXXV. Middle-dot test string: VII·IV·MCMLXXXV."
+          "body": "Day first gives VII/IV/MCMLXXXV. Month first gives IV/VII/MCMLXXXV. For a punctuation comparison try VII·IV·MCMLXXXV as well. This Roman numeral tattoo date is useful for checking the direction of IV. Moving the I to the other side of V turns four into six."
         },
         {
-          "title": "Editing an example for your own date",
-          "body": "Replace one group at a time and read it back against the tables. If you change the year, leave the day and month groups in place until the new year is confirmed; if you change the order, rewrite all three groups rather than moving one group in isolation. This keeps the date from drifting while you edit."
+          "title": "9 September 2009",
+          "body": "IX.IX.MMIX repeats the same pair three times. Check the first two groups together, then cover them and inspect the year on its own. A final XI would make that year 2011. This example is especially useful if you want an arrangement with repeated shapes and a short overall line."
         }
       ]
     },
     {
       "id": "paste-and-compare",
-      "title": "Paste the numerals into the workbench",
-      "body": "Open the [homepage workbench](/) and paste the numeral string into the lettering field. Compare the date across the four styles, then adjust the spacing between the day, month and year groups until the hierarchy reads clearly. If you change the order or separator, paste the new string and compare again rather than editing only one style's preview.",
+      "title": "See the exact date in four styles",
+      "body": "Open the [homepage workbench](/) and paste the Roman numeral tattoo date into Your words. Wait for the four previews. You can change the text and see the same correction in each style.",
       "items": [
         {
-          "title": "Compare all four styles",
-          "body": "Look at how the same numeral string sets in each style. The year group is usually the longest, so watch whether it overpowers the day and month. Adjust spacing between groups, not the numeral characters, to fix balance."
+          "title": "Compare a short and a long group",
+          "body": "Look at II beside MCMXC in Flowing script, Bold traditional, Fine line and Blackletter. Start with the shape of the two I strokes. Can you still count them when you step back from the screen? Then look for the gap between C and M. Distinctive outlines can make a design memorable while asking more of the reader."
         },
         {
-          "title": "What to do if the preview looks wrong",
-          "body": "First check the string against the tables, then check the separator in each style. If only one style shows a box or a gap, the issue is glyph coverage in that style rather than the date itself. Change the separator or choose a style that renders the character, and continue comparing."
+          "title": "Test one change at a time",
+          "body": "Keep the lettering size fixed and try a small increase in Letter spacing under More options. Look at the gap between the two I characters again. That control affects the line broadly. To increase only the space around a divider, edit the spaces in Your words. Check whether the added space changes how much room is left for the final year."
         },
         {
-          "title": "Keep the date readable while spacing",
-          "body": "Spacing changes the rhythm of the line, not the date. If a group starts to look attached to its neighbour, increase the gap between groups; if the line feels loose, reduce it. Do not remove the separator to tighten the layout, because that makes the three groups harder to distinguish."
+          "title": "Ask someone to read the result",
+          "body": "Show a friend the unmirrored Roman numeral tattoo date without showing them the original note. Ask them to copy exactly what they see, including every I and each separator. Compare that transcription with your text. You can spot an ambiguous letter this way even if the reader has never learned Roman numerals."
+        }
+      ]
+    },
+    {
+      "id": "paired-dates",
+      "title": "Keep two dates distinct on a small proof",
+      "body": "An anniversary pair can be harder to check than either line on its own. Write out the dates in full before you try to balance the two strings visually.",
+      "items": [
+        {
+          "title": "Compare two similar years",
+          "body": "Imagine 18 June 1998 and 18 June 2018. In day-first order the lines read XVIII.VI.MCMXCVIII and XVIII.VI.MMXVIII. The final VIII looks familiar in both. Cover the repeated day and month while you inspect the start of each year. Read MCM as 1900 and MM as 2000, then check the remaining groups against the table."
+        },
+        {
+          "title": "Compare the widths on paper",
+          "body": "Preview each line separately. Printing both at the same overall width may make the shorter one look heavier because its letters can occupy more room. Place the proofs beside each other. Decide whether the priority is to match the outside edges or keep the heights of the numeral strokes similar. Give your artist the unaltered text and circle the comparison you prefer."
         }
       ]
     },
     {
       "id": "glyph-check",
-      "title": "Glyph check before you commit",
-      "body": "The numerals use only the characters I, V, X, L, C, D and M. Those seven letters are the building blocks of Roman numerals. The separator is punctuation, and punctuation coverage varies by style. Test your chosen separator in each of the four styles and look for missing-glyph boxes, blank gaps or fallback shapes. Do not assume that every style includes your chosen punctuation; verify the actual character you plan to use. If a style cannot render the separator, choose a different separator or style. For missing-glyph help and the settings to include in a report, see the [support page](/support/).",
+      "title": "Check for missing punctuation and accidental changes",
+      "body": "Every preview depends on the characters available in its font. A period and a middle dot are separate characters even when both appear as a small round mark. If you need help describing a display problem, the [support page](/support/) explains how to report it.",
       "items": [
         {
-          "title": "Test the exact character",
-          "body": "A period, a middle dot and a slash are different characters, so a style that renders one may not render another. Type the exact separator you want, in the exact order you want, and check every style rather than assuming the preview will fall back cleanly."
+          "title": "Test the exact text you intend to send",
+          "body": "Paste the Roman numeral tattoo date from the place where you saved it. A notes app may change punctuation or introduce a space that you did not type. Compare the lettering field with the chosen sample, character by character. Use ordinary uppercase I, V, X, L, C, D and M for the numerals."
         },
         {
-          "title": "What a missing glyph looks like",
-          "body": "A missing glyph often appears as an empty rectangle, a box with a cross or a question mark inside a box. A blank space where punctuation should be is also a failure. Do not export a string with a visible missing-glyph box; change the separator, the style or both, and re-check."
+          "title": "Read a warning before you change the date",
+          "body": "A missing glyph warning points to a character the style cannot draw. Try the same sequence with a plain period where you had a decorative divider. If the letters appear, you have isolated the issue. Keep the numeric groups intact. Choose a supported separator or another style that can show the one you want."
         },
         {
-          "title": "Check the whole date, not only the separator",
-          "body": "Look at all three groups after the separator passes. A style that renders the separator may still show a weak or mismatched letterform at small sizes. Review the complete string in the workbench before moving on to the size check."
+          "title": "Check repetitions from the end",
+          "body": "On a long line, begin with the final group and count backwards. In MCMLXXXVIII the final VIII contains three I strokes. Find each one. Then check the three X characters after L. A line can display every character successfully and still spell the wrong number if one was missing in the original input."
         }
       ]
     },
     {
       "id": "size-and-export-check",
-      "title": "Size check, mirroring and export",
-      "body": "Once the date reads correctly, set the intended width in centimetres or inches in the workbench. Review the spacing between the day, month and year groups at that real size, not only on the zoomed-in screen. Check that the separator is still visible and that no group looks crowded or detached. When the layout is right, mirror the lettering for transfer paper if you need a transfer, then export once the date reads correctly. Re-check the exported file before you send it to a tattoo artist or print it: the date should still read in the intended order, the separator should be present, and the width should match what you set.",
+      "title": "Print the lettering at the intended width",
+      "body": "A Roman numeral tattoo date can look spacious on a large screen and crowded on a paper strip. A physical proof gives you and the artist a shared size to discuss.",
       "items": [
         {
-          "title": "Width in cm or in",
-          "body": "Set the width value in the unit you actually use for the tattoo. A width typed in inches should not be treated as millimetres or as a screen dimension. Review the spacing at that width before mirroring or exporting."
+          "title": "Set the print width under More options",
+          "body": "For a first comparison, choose cm and enter 8. The workbench should show an 80 mm PDF width. If you prefer inches, 3 inches gives 76.2 mm. Switching units changes how the number in the width field is interpreted. Always check the millimeter readout after switching."
         },
         {
-          "title": "Mirror only the transfer copy",
-          "body": "Mirroring reverses the lettering for transfer paper. Keep a non-mirrored copy for reading and checking the date. If you export the mirrored file, make sure the export is the one you intend to use for the transfer and not the file you keep as the visual reference."
+          "title": "Fit the selected paper",
+          "body": "Choose A4 or Letter and check the warning beside the controls. At 20 cm wide, lettering exceeds the horizontal space reserved for an A4 proof. Reduce the width and wait for the previews to update. A tall design also needs enough room above the measuring line. The ability to download an image does not guarantee that a measured PDF fits the page."
         },
         {
-          "title": "Export formats",
-          "body": "The workbench exports a transparent PNG, a path SVG and an actual-size PDF. Use the transparent PNG for sharing, the path SVG when the lettering needs to scale as vector paths, and the actual-size PDF when the next step is printing at the width you set. Before sending any of them, re-check the order, separator and width."
+          "title": "Check the rule on the paper",
+          "body": "Download the PDF and print at actual size. Measure the separate straight line near the bottom of the page. It should be 100 mm. If it measures 95 mm, the printer has reduced the whole page. An intended 80 mm design on that proof would be about 76 mm. Check the print scaling and repeat the measurement before judging the spacing."
         },
         {
-          "title": "Print and transfer check",
-          "body": "If you print the actual-size PDF, measure the printed width against the value you set before treating the print as final. For a transfer, confirm that the mirrored copy and the non-mirrored reference carry the same date. A quick read-through of the three groups catches a separator that disappeared in export or a year group that shifted."
+          "title": "Keep a readable copy and label any mirror",
+          "body": "First save and check the Roman numeral tattoo date in its normal reading direction. If the artist requests a reversed transfer reference, choose Mirrored for transfer and keep the second file clearly labeled. Compare both with the original date in words. A mirrored preview is a poor place to decide whether IV or VI was the intended number."
         }
       ]
     }

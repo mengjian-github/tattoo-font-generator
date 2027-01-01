@@ -723,3 +723,11 @@ a.ss-skip:focus { position:absolute; left:12px; top:10px; z-index:100; padding:8
 @media(max-width:640px){
   .ss-header .ss-header-row .ss-brand-name { text-wrap:balance; }
 }
+
+.ss-footer.ss-lines[data-chrome="site"] .ss-footer-small {
+  color: inherit;
+}
+.ss-footer.ss-lines[data-chrome="site"] .ss-footer-columns > nav:has(> .ss-footer-group) {
+  flex-flow: row wrap;
+  gap: clamp(1.25rem, 6vw, 5rem);
+}

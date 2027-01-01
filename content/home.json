@@ -2,7 +2,7 @@
   "title": "Tattoo Font Generator – Compare 4 Styles, Export PNG, SVG, PDF",
   "description": "Tattoo Font Generator is a free browser workbench to compare four real lettering styles side by side and export transparent PNG, path SVG or sized PDF files.",
   "h1": "Tattoo Font Generator",
-  "heroText": "Compare four real tattoo lettering styles side by side and export PNG, SVG or sized PDF free.",
+  "heroText": "Type a name, date or short line into the tattoo font generator. Compare four styles with the same spelling, check the design at a measured width and download a PNG, SVG or printable PDF.",
   "ctas": [
     {
       "label": "Compare my lettering",
@@ -13,168 +13,167 @@
   "sections": [
     {
       "id": "tool",
-      "title": "Your lettering workbench",
-      "body": "Runs entirely in the visitor's browser: text, rendering and every export are produced locally and never uploaded. More answers: [common lettering questions](#faq).",
-      "items": []
+      "title": "Compare your own words in four lettering styles",
+      "body": "Choose Emma below for a quick test, or enter your own text. A useful first comparison is the space between two repeated letters. Try changing the spacing by a small amount, then look at both letters again. For help with the controls, see [common lettering questions](#faq)."
     },
     {
       "id": "lettering-styles",
-      "title": "Four distinct lettering directions",
-      "body": "Four separately designed fonts, never one face dressed up: compare name tattoo fonts with capitals, descenders and spacing together.",
+      "title": "Look at the same name four ways",
+      "body": "The tattoo font generator shows four drawings of your text. Start by looking for one letter you would want someone to recognize immediately. Cover the captions and see which version you can read from a little farther away.",
       "items": [
         {
           "title": "Flowing script",
-          "body": "A script tattoo font suits connected movement and informal signatures. Inspect joins between letters closely, especially around double letters and capital initials."
+          "body": "Look where the end of one letter meets the start of the next. With Emma, follow the line through the two middle letters and count the small arches. A continuous join can make the name feel handwritten. Too much extra spacing can separate the strokes that give it that effect."
         },
         {
-          "title": "Old English blackletter",
-          "body": "An old english tattoo font brings dense vertical rhythm and angular detailing. Short words read cleanly; long sentences need generous spacing to stay legible."
+          "title": "Bold traditional",
+          "body": "Try a word with a round letter beside a straight one. Compare the spaces inside the round letters with the dark strokes outside. Reduce the size of the preview until you can see the whole word easily. Does a small enclosed space still look open?"
         },
         {
-          "title": "Fine serif lettering",
-          "body": "Fine line lettering emphasizes slender strokes and restrained serifs. Compare counters, the enclosed spaces inside letters such as o and e, at your intended width."
+          "title": "Fine line",
+          "body": "In the tattoo font generator this style has a steady, typewritten rhythm. Use it as a reference for checking the order of letters and punctuation. In a date such as XIV.II.MCMXC, check the two I characters in the middle and the periods on either side."
         },
         {
-          "title": "Bold traditional type",
-          "body": "Heavy, steady stems give bold traditional lettering strong contrast against skin. It can anchor a short motto or surname without delicate ornamental details."
+          "title": "Blackletter",
+          "body": "Pay attention to the first capital and the repeated vertical strokes in the middle. Try William in this style. Look at the two lowercase l characters and the i that follows them. If you need to know the name already to read it, compare a different spacing or a more open style."
         }
       ]
     },
     {
       "id": "names-and-quotes",
-      "title": "Cursive name examples you can edit and try",
-      "body": "Real classic names that load straight into the cursive tattoo font generator workbench above — press a name, then redraw, mirror or switch units to see it at tattoo size.",
+      "title": "Try a name and inspect one detail at a time",
+      "body": "Each button loads the exact name into the tattoo font generator. Keep a copy of your own wording before using a sample. These examples are starting points for comparing letter shapes.",
       "items": [
         {
           "title": "Emma",
-          "body": "Short script name: check how the double m joins and whether the final a closes cleanly."
+          "body": "Watch where the first m ends and the next one starts. A useful script sample keeps both letters recognizable without a break that looks like a space between words."
         },
         {
           "title": "Charlotte",
-          "body": "Longer name — watch capital C's entry stroke and the tt crossing stay even at small width."
+          "body": "Compare the wide initial C with the tall strokes towards the end. Look at the pair of t characters. Their crossbars can dominate the name when the design is very small."
         },
         {
           "title": "Henry",
-          "body": "Capital H with a flowing y descender; a good test of tails that reach without clipping."
+          "body": "Check how much space the descending y needs below the other letters. If the lower stroke is the part you like, give it room in your placement sketch."
         },
         {
           "title": "Amelia",
-          "body": "Look at the two l ascenders and the m joins: connected script should stay readable at 2 cm."
+          "body": "Cover the capital A and look at the smaller letters. If they disappear beside the opening flourish, compare the same name in a style with a more modest initial."
         },
         {
           "title": "William",
-          "body": "Capital W plus a double l — classic script lettering name that shows spacing rhythm well."
+          "body": "Count the repeated uprights from left to right. Try a slight increase in the spacing control, then look at the whole word again. A gap large enough to separate two letters may open the others too far."
         },
         {
           "title": "Olivia",
-          "body": "Round o's and a swashing l; check counters stay open when the lettering is mirrored."
+          "body": "Find the small i dots and the shallow join around the v. Look at both the normal and the reduced preview. The rounded O can make a useful counterweight to an angular ending."
         },
         {
           "title": "James",
-          "body": "Compact name where the final s tail carries the whole flow — try mirroring for transfer."
+          "body": "Check the distance from the lower curve of the J to the next letter. Compare the last s with the first capital. Both ends contribute to the apparent center of the word."
         },
         {
           "title": "Eleanor",
-          "body": "Capital E flourishes against narrow letters; confirm nothing clips at the canvas edge."
+          "body": "Trace the difference between the capital E and the following l. Keep that pair in view when you compare a more decorative option with the fine line sample."
         }
       ]
     },
     {
       "id": "date-layouts",
-      "title": "Date formats that read well as a tattoo",
-      "body": "The same lettering carries dates in a few standard layouts — load one into the workbench and judge the spacing at real width before you commit. To turn a day, month and year into numerals first, use the [Roman numeral tattoo date converter and chart](/roman-numeral-tattoo-date).",
+      "title": "Write a date so someone else can check it",
+      "body": "Keep the date in ordinary words beside the numeral version. The tattoo font generator draws whatever you type. Use the [Roman numeral tattoo date reference and chart](/roman-numeral-tattoo-date/) to look up each group before you paste it here.",
       "items": [
         {
-          "title": "Roman numerals",
-          "body": "The classic date tattoo. Numerals carry no lowercase joins, so check the gaps between groups (day · month · year) stay even at 2 cm width."
+          "title": "Day first",
+          "body": "For 14 February 1990, try XIV.II.MCMXC. Point to the day, the month and the full year in each preview. Check the number of narrow I strokes twice, especially when the chosen style gives the letters long decorative ends."
         },
         {
-          "title": "Numeric with separators",
-          "body": "Formats like 06.14.2025 or 14-06-2025: separators are full glyphs in each style, so confirm dots or dashes render rather than fall back to boxes."
+          "title": "Month first",
+          "body": "The same date can read II/XIV/MCMXC. Keep the order in the message you give the artist. If both the month and day are numbers under thirteen, two people may read the same line as different dates."
         },
         {
-          "title": "Written-out month",
-          "body": "Longest layout of the three — measure how many centimeters the full wording needs before it wraps or clips at the canvas edge."
+          "title": "Words and numbers",
+          "body": "Compare the numerals with “14 Feb 1990” at the same print width. This short version can be easier to check in a small design. Try the actual capital letters, spaces and punctuation you intend to use."
         }
       ]
     },
     {
       "id": "how-it-works",
-      "title": "How the workbench works",
-      "body": "Four steps, all in the browser — nothing is uploaded anywhere.",
+      "title": "Turn a screen preview into a useful comparison",
+      "body": "A practical way to use the tattoo font generator is to change one thing on each pass. A name that is easy to read on a large display deserves a second look at its intended physical size.",
       "items": [
         {
-          "title": "1. Type your words",
-          "body": "Enter names, a date or a quote in the input. The workbench redraws as you edit."
+          "title": "Enter the exact wording",
+          "body": "Type the name or line into Your words. Check the spelling before you start picking a style. Include any accents and apostrophes you want to keep. The previews update after you stop typing. Generate lettering lets you run the comparison again."
         },
         {
-          "title": "2. Pick one of four styles",
-          "body": "Compare the four lettering directions side by side and select the one that fits."
+          "title": "Set a baseline",
+          "body": "Open More options. Try size 72 pt and letter spacing 0 pt, with Mirror off. Save the normal reading version before making changes. Pick a specific question, such as whether both middle letters of Emma remain visible at the chosen width."
         },
         {
-          "title": "3. Set width and units",
-          "body": "Enter the desired size in centimeters or inches, and mirror the lettering if you want a transfer-ready flip."
+          "title": "Change the spacing",
+          "body": "Try moving Letter spacing to 2 pt. Compare the joins with the first version in the tattoo font generator. Look for improvement in the problem pair, then read the rest of the word. This control moves letters across the design. It cannot isolate a single pair."
         },
         {
-          "title": "4. Export",
-          "body": "Download a transparent PNG, a path SVG, or an actual-size print PDF with the 100 mm calibration line."
+          "title": "Compare paper proofs",
+          "body": "Start with a width of 8 cm on A4. After checking the preview, download the PDF, change the width to 10 cm and prepare a second proof. Write the width on each printed sheet. Look at them from the distance at which you expect to see the lettering."
         }
       ]
     },
     {
       "id": "style-checkpoints",
-      "title": "Style checkpoints before you commit",
-      "body": "Two quick inspection lists for the styles people ask about most, beyond flowing script.",
+      "title": "Compare initials, a short phrase and a long name",
+      "body": "Two words can look good separately and awkward together. A second reading pass can reveal a space that looks like punctuation or a mark that could be mistaken for part of another letter.",
       "items": [
         {
-          "title": "Old English checkpoint",
-          "body": "Blackletter lettering: dense verticals and angular capitals. Test a capital initial alone, keep words short, and widen spacing before judging legibility."
+          "title": "Test the space between words",
+          "body": "Type “Still here” in the tattoo font generator. In Flowing script, compare the gap after the two l characters with the gaps inside each word. Try “STILL HERE” next. The wording stays the same, but the capital shapes change the amount of dark space in the line."
         },
         {
-          "title": "Chicano checkpoint",
-          "body": "Fine-line script: connected joins between every letter, doubled letters (ll, ee) drawn as deliberate curls, and long final-letter tails — check each at print size."
+          "title": "Check a long name without losing a letter",
+          "body": "Look at the first and last letter of Charlotte, then cover the ends and inspect the middle. If the small shapes start to merge, compare a wider proof before shortening the name. A different style can keep the intended spelling while giving a crowded pair more room."
         }
       ]
     },
     {
       "id": "troubleshooting",
-      "title": "Missing glyph boxes (□) and how to fix them",
-      "body": "If a style draws hollow boxes instead of letters, that font has no glyph for those characters.",
+      "title": "Why a character is missing or a download is unavailable",
+      "body": "A font needs a drawing for every character in the input. A typed character can look fine in the text field and still be unavailable in a particular lettering style.",
       "items": [
         {
-          "title": "Why boxes appear",
-          "body": "Every tattoo font covers a fixed character set. A character outside it — an accented letter, a symbol, an emoji — renders as the font's missing-glyph box (□). The workbench warns per style and clears the previous result when it happens."
+          "title": "Find the character that failed",
+          "body": "Read the missing glyph message on the affected card in the tattoo font generator. Try the exact character by itself, then the complete word. A straight apostrophe and a curly apostrophe are separate characters. Keep the spelling intact while comparing which styles can display it."
         },
         {
-          "title": "Picking a fallback font",
-          "body": "First replace non-ASCII characters with plain letters. If the character must stay, switch the style to one with wider coverage, such as the flowing script or bold traditional face, and redraw. Check every character is drawn before exporting."
+          "title": "Check whether only the PDF is unavailable",
+          "body": "A warning about the paper size means the lettering does not fit the selected page with the required space around it. Try a smaller print width. With a missing character, the affected style needs a supported drawing of that character before any of its formats can be saved."
         }
       ]
     },
     {
       "id": "export-formats",
-      "title": "Exports built for real files",
-      "body": "Every export is drawn from glyph outlines, not from a screenshot of styled text. The table matches each format to its practical handoff.",
+      "title": "Which file should you download?",
+      "body": "The first style offers individual PNG, SVG and PDF buttons. Expand Download the other three styles for the other samples. Choose what to send based on the question your artist needs to answer.",
       "items": [
         {
-          "title": "Transparent PNG for mockups",
-          "body": "A clear background lets lettering sit over a body-part photo or reference image without a solid white box covering the underlying picture."
+          "title": "PNG for a visual mockup",
+          "body": "A transparent background lets you place the lettering over a picture or a color in a separate editor. Check a dark letter against both a light and a darker background. Keep the original download instead of passing a screenshot through several messaging apps."
         },
         {
-          "title": "SVG without font dependencies",
-          "body": "Because letters become paths, the recipient does not need the original typeface installed. There is no script or foreignObject markup hidden inside."
+          "title": "SVG for editable outlines",
+          "body": "The tattoo font generator exports letter shapes as paths. A recipient can inspect those outlines in a vector editor without having to install the same typeface. Keep your wording in a separate text note because an outline is a picture of a letter."
         },
         {
-          "title": "Print PDF at actual size",
-          "body": "For print PDF actual size output, choose A4 or Letter, enter the desired width in centimeters or inches, and print at 100 percent. Disable Fit to page or Shrink oversized pages."
+          "title": "PDF for a measured print",
+          "body": "Choose the unit, width and paper first. A calibration line gives you a separate length to check with a ruler. The width applies to the lettering in the PDF. A border around a PNG can make the full picture measure differently."
         },
         {
-          "title": "Measure the 100 mm line",
-          "body": "Before judging the lettering, measure the printed 100 mm calibration line with a ruler. If it does not measure 100 mm, correct the printer scale first."
+          "title": "Other styles for a comparison",
+          "body": "If your browser asks about multiple downloads, review the filenames you received before trying again. A design that cannot fit the page may still have image files. Confirm that the measured PDF is present if that is what your artist requested."
         },
         {
-          "title": "No clipped flourishes",
-          "body": "Outline bounds account for swashes and descenders when placing artwork on the page, so extended terminals are not cut off at the paper or canvas edge."
+          "title": "File names for review",
+          "body": "Keep the normal sample and any mirrored version in clearly named files. Add the width to your own copy of each filename. That small step makes it easier to discuss the same proof when you compare designs later."
         }
       ],
       "table": {
@@ -224,107 +223,107 @@
     },
     {
       "id": "scale-and-mirror",
-      "title": "Size in cm or inches, mirror before you commit",
-      "body": "The workbench takes the physical size you already decided on, and mirrors the lettering the way a stencil transfer will show it.",
+      "title": "Check the width and direction on paper",
+      "body": "Use the millimeter readout in the tattoo font generator to confirm the intended size after every change of unit.",
       "items": [
         {
-          "title": "Enter a width, not a zoom",
-          "body": "Type the lettering width in centimeters or inches and the PDF is placed at exactly that size on A4 or Letter paper, with the 100 mm line to verify the print."
+          "title": "Verify the calibration line",
+          "body": "With cm selected, 8 means 80 mm. With inches selected, 3 means 76.2 mm. Print the PDF at actual size. The separate line should measure 100 mm. If yours measures 90 mm, the page has been reduced to nine tenths of its size. Correct the printer setting and measure again before judging the lettering."
         },
         {
-          "title": "Mirror for stencil placement",
-          "body": "Flip the lettering horizontally to check how it reads in reverse before transfer, and switch back with one click — the underlying outlines are untouched."
+          "title": "Keep the original reading direction",
+          "body": "Review the name or date with Mirror off. Use Mirrored for transfer only if your artist requests a reversed copy. Mirror changes the orientation of the artwork. It leaves the text in the input field readable, so check the exported image itself before sending it."
         }
       ]
     },
     {
       "id": "glyphs-and-licenses",
-      "title": "Real glyphs and clear licenses",
-      "body": "Bundled fonts are packaged with the site and selected for web embedding and document export. Their outlines are used directly, with no Unicode character substitution.",
+      "title": "Fonts, characters and the file you share",
+      "body": "The tattoo font generator uses a drawing for each supported character. The same typed name can therefore produce four distinct outlines.",
       "items": [
         {
-          "title": "No fake fancy characters",
-          "body": "Copy-and-paste stylized text swaps ordinary letters for unrelated mathematical symbols. Those characters often lack consistent spacing and are not genuine outlines from one typeface."
+          "title": "Keep the original text",
+          "body": "Copying the letters from Your words gives you the spelling. To share how the script actually looks, send an image, outline or PDF. Someone reading an ordinary text message may see a completely different typeface."
         },
         {
-          "title": "Attribution and license records",
-          "body": "Font author, source and license notices accompany the bundled font information. The license governs the font software; your exported lettering reference remains artwork you can share with your artist."
+          "title": "Record the version you chose",
+          "body": "Give the artist the style label alongside your chosen file. If you later try a new apostrophe or change the spelling, regenerate the artwork and review its shape. An old image keeps the outlines from the earlier text."
         }
       ]
     },
     {
       "id": "privacy-and-independence",
-      "title": "Local processing and independence",
-      "body": "Your words are rendered in your own browser, and font files are served as static assets. Lettering text and exported artwork are not uploaded for processing.",
+      "title": "Keep personal wording in your control",
+      "body": "The workbench draws your lettering in this browser. Your downloaded files may contain a name or a date that matters to someone else.",
       "items": [
         {
-          "title": "Independent workbench",
-          "body": "Tattoo Font Generator is independent and is not affiliated with, endorsed by or sponsored by the typeface designers or brands it names. Use is covered by our [terms of service](/terms/)."
+          "title": "Before sharing",
+          "body": "Check the filename and the visible text. Use an invented name for a general question about spacing. See the [terms of service](/terms/) before distributing material for a project."
         },
         {
-          "title": "Licensing reference",
-          "body": "The [SIL Open Font License](https://openfontlicense.org/) explains embedding, document use and reserved font names. Bundled license notices remain part of the site’s attribution records."
+          "title": "Font information",
+          "body": "The [SIL Open Font License](https://openfontlicense.org/) provides a reference for the font license. If a collaborator needs the font software itself, check the individual font’s accompanying information. An exported outline can be enough for reviewing the drawing."
         }
       ]
     },
     {
       "id": "artist-handoff",
-      "title": "Taking the result to your artist",
-      "body": "A useful tattoo lettering reference answers three questions quickly: what the exact words say, which letter style you prefer, and how wide the line should sit.",
+      "title": "Send a brief that your artist can check",
+      "body": "A useful handoff from the tattoo font generator includes the exact wording, the size to discuss and a readable reference.",
       "items": [
         {
-          "title": "Send PDF for scale",
-          "body": "Give the artist the measured PDF when physical size is the main decision, and mention that you already checked the printed calibration line at 100 percent."
+          "title": "Include one clear preference",
+          "body": "Try “Emma, 80 mm wide, Flowing script. I like the capital E, but I want both middle letters easy to read.” Attach the unmirrored version first. Ask which features the artist would redraw for the intended placement."
         },
         {
-          "title": "Report a site issue clearly",
-          "body": "If a downloaded file looks wrong, note the exact text, chosen style, export format and paper or width setting, then write through our [support page](/support/)."
+          "title": "Describe a problem precisely",
+          "body": "If a style fails to draw a character, note the style, character and browser. For a print issue, add the width, unit, paper and measured line length. The [support page](/support/) gives you a place to report the issue without sending private wording."
         }
       ]
     },
     {
       "id": "faq",
       "title": "Common lettering questions",
-      "body": "Short answers on character support, physical dimensions and using your exported files."
+      "body": "Use these checks if the preview, printed size or downloaded file looks different from what you expected."
     },
     {
       "id": "ready-to-try",
-      "title": "Generate lettering",
-      "body": "Ready with your own words? [Generate lettering](#workbench)"
+      "title": "Compare a first proof",
+      "body": "Take one word and one intended width back to the tattoo font generator. [Generate lettering](#workbench) and check the detail you care about most."
     }
   ],
   "faq": [
     {
-      "question": "Is Tattoo Font Generator free to use and export?",
-      "answer": "Yes. The free version includes comparing all four lettering styles, adjusting size, spacing and mirror, and exporting transparent PNG, path-only SVG and sized A4 or Letter PDF files. You do not need an account, and there is no checkout or paid upgrade step."
+      "question": "Can I try the tattoo font generator without an account?",
+      "answer": "Yes. You can enter text, compare the four styles and download a supported file directly from this page."
     },
     {
-      "question": "Why does one style show a missing glyph warning?",
-      "answer": "That typeface does not contain at least one character you entered, such as a particular accented letter, punctuation mark or symbol. The warning lets you change the text or pick another style before export. The workbench does not replace missing letters with lookalike characters from elsewhere."
+      "question": "Can I use an accented name?",
+      "answer": "Enter it exactly as written and inspect each preview. The available characters depend on the font. Choose a style that preserves the original spelling."
     },
     {
-      "question": "How do I print my lettering at the exact size?",
-      "answer": "Export the PDF with your chosen width in centimeters or inches and select A4 or Letter paper. In your print dialog, choose 100% scale or Actual size, and turn off Fit to page. After printing, measure the 100 mm calibration line with a ruler before measuring your lettering."
+      "question": "Does a larger point size set the physical print width?",
+      "answer": "Set Print width separately under More options. The PDF readout gives the width in millimeters. Verify the calibration line on the printed page."
     },
     {
-      "question": "Can I use the exported lettering for a real tattoo?",
-      "answer": "Yes, as a lettering reference you can discuss and refine with your tattoo artist. PNG, SVG and PDF files give clean outlines and measurable scale, but your artist still decides stencil preparation, safe line weight and final sizing for skin placement, curvature and long-term healing."
+      "question": "Can I adjust the gap between two letters only?",
+      "answer": "The letter spacing control affects the whole sample. Point out the exact pair to your artist if the other letters already look right."
     },
     {
-      "question": "What is the difference between SVG and transparent PNG?",
-      "answer": "SVG stores each letter as vector outline paths, so it scales cleanly and does not require the original font to be installed. Transparent PNG is a pixel image with a clear background, useful for mockups and quick viewing, but enlarging it too far reduces crispness."
+      "question": "What happens when I type a date?",
+      "answer": "The tool renders your text as entered. Look up any Roman numeral groups before typing them. Keep a separate copy of the original date."
     },
     {
-      "question": "Does entering an accented name or an apostrophe change the date or spelling?",
-      "answer": "No. Your text is rendered as entered rather than automatically corrected or translated. Whether a particular accent or apostrophe appears depends on that bundled font's character coverage. If coverage is missing, you receive a warning and can choose another style without losing the original input."
+      "question": "Can I print on Letter paper?",
+      "answer": "Choose Letter in More options and check the width again. Reduce it if you see a warning that the design does not fit."
     },
     {
-      "question": "Are the fonts safe to use in exported documents?",
-      "answer": "Only locally bundled fonts with embedding and document-use permission are included, with author and license attribution recorded. Licenses such as the SIL Open Font License permit font embedding and documents created with the fonts, while placing separate conditions on redistributing or selling the font software itself."
+      "question": "What should I keep after choosing a style?",
+      "answer": "Save the readable proof, the exact spelling and your settings. A separate mirrored copy can be useful if your artist asks for one."
     },
     {
-      "question": "Can I set a date as Roman numerals and mirror the design for transfer paper?",
-      "answer": "Yes. Type the numerals as ordinary text (for example IV·XX·MMXXVI) and every style renders them; if a numeral glyph is missing you get a warning rather than a lookalike letter. The Mirror switch flips the lettering horizontally so you can print the PDF or PNG onto tattoo transfer paper and place it the right way round on skin."
+      "question": "Does the preview predict the final tattoo?",
+      "answer": "It shows flat lettering at the selected settings. Review the print with your artist to discuss how the design will work in the intended position."
     }
   ],
   "schema": {
