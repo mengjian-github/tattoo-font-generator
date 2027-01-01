@@ -33,7 +33,7 @@
     {
       "id": "export-help",
       "title": "Export and transfer checks",
-      "body": "Tell us which output failed and include the settings that affect its dimensions or orientation.",
+      "body": "Tell us which output failed and include the settings that affect its dimensions or orientation. If the printed sheet comes out at the wrong size, the [tattoo stencil print size guide](/tattoo-stencil-print-size/) walks through the ruler check and the printer setting that fixes it.",
       "items": [
         {
           "title": "PNG and SVG output",

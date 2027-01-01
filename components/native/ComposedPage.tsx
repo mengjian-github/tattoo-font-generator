@@ -124,6 +124,12 @@ export function ComposedPage({
           )
         )}
 
+        {content.faq?.length && !(content.sections ?? []).some((section) => section.id === "faq") ? (
+          <Section id="faq" title="Common lettering questions">
+            <Faq items={content.faq} />
+          </Section>
+        ) : null}
+
         {form ? (
           <Section id="message-form" title="Send a message">
             <ContactForm />

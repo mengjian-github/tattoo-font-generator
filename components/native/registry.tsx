@@ -9,6 +9,7 @@ import {
   PrivacyPage,
   RomanNumeralDatePage,
   SupportPage,
+  TattooStencilPrintSizePage,
   TermsPage,
 } from "./pages";
 
@@ -49,4 +50,5 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/about/": AboutPage,
   "/roman-numeral-tattoo-date/": RomanNumeralDatePage,
+  "/tattoo-stencil-print-size/": TattooStencilPrintSizePage,
 };

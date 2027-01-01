@@ -35,3 +35,7 @@ export function AboutPage(props: NativeRouteProps) {
 export function RomanNumeralDatePage(props: NativeRouteProps) {
   return <ComposedPage {...props} />;
 }
+
+export function TattooStencilPrintSizePage(props: NativeRouteProps) {
+  return <ComposedPage {...props} />;
+}

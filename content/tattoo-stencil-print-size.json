@@ -1,0 +1,168 @@
+{
+  "title": "Tattoo Stencil Print Size: Print Lettering at Real Size",
+  "description": "Tattoo stencil print size on paper: set a real width in cm, print at 100%, check the 100 mm calibration line, and hand your artist a measured proof.",
+  "h1": "Tattoo Stencil Print Size: Print It at Real Size and Check the Width With a Ruler",
+  "heroText": "Set your lettering to a real width in centimetres, print the PDF at 100%, and check the 100 mm line on paper with a ruler before you hand it to your artist.",
+  "ctas": [
+    {
+      "label": "Open the workbench",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "set-words-and-width",
+      "title": "Set your words and a real width in centimetres",
+      "body": "The workbench is the first thing on this page, with the sample name Emma already in the text box. Edit it, add a middle name or a whole phrase, then choose one of the four styles. Set the print width in centimetres or inches, and choose A4 or Letter for the paper. That width is the number the whole sheet hangs on.",
+      "items": [
+        {
+          "title": "What the width measures",
+          "body": "The print width runs from the outer edge of the first stroke to the outer edge of the last. It is not the text box, and it is not the space between the first two letters. For a flowing script name, the swash at the start and the tail at the end are part of the measurement. That is why a tall letter and a wide tail can give you the same width on a different word."
+        },
+        {
+          "title": "Choose A4 or Letter before you set the width",
+          "body": "A4 and Letter differ in their proportions, and the page the export is set to is the page your printer has to expect. Set the paper first, then the width, so the lettering is placed on the sheet you actually load. If you change the paper later, reset the width to the number you want."
+        },
+        {
+          "title": "Edit the sample rather than starting blank",
+          "body": "Emma is the example the workbench preloads so you can see a complete result before you type your own. Watch how the four styles change the same word: the flowing script, the block capitals, the thin serif and the heavy traditional face all read as Emma, but they take different amounts of width and height. Pick the style you want, then type your own words over it."
+        }
+      ]
+    },
+    {
+      "id": "print-at-100",
+      "title": "Print at 100% and check the 100 mm calibration line",
+      "body": "In your print dialog, choose Actual size or 100%. Do not choose Fit to page or Scale to fit, because those options shrink or stretch the page to the margins and the printed size no longer matches the width you set. Then clamp the ruler on the calibration line at the bottom of the sheet before you measure the lettering. The workbench documents a tolerance of 0.2 mm on the exported width.",
+      "items": [
+        {
+          "title": "Read the calibration line first",
+          "body": "The calibration line is printed at exactly 100 mm on the exported page. Lay a ruler along it, edge to edge. If it reads 100 mm, the printer is printing at actual size and the rest of the page can be trusted. If it reads 95 mm or 103 mm, the print job was scaled, and no lettering measurement on that sheet means anything yet."
+        },
+        {
+          "title": "Then measure your lettering",
+          "body": "Place the ruler across the printed word from the outer edge of the first stroke to the outer edge of the last. That reading should match the width you set in the workbench. A 14 cm setting should measure 140 mm on paper. You are checking a 100% print, so the ruler is the final word on whether the tattoo stencil print size you asked for is what came out."
+        },
+        {
+          "title": "Measure both ends consistently",
+          "body": "Put the zero end of the ruler on the outer edge of the first stroke, not on the first letter's centre. On a script tail, find the outermost point of the tail and measure to that. Writing the reading beside the printed word lets you show your artist what you checked and how."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: a 14 cm script name on A4",
+      "body": "This is one complete pass from input to a measured sheet. In the workbench, the text box holds Emma. Choose the flowing script style, set Print width to 14 cm, and choose A4. Export the sized PDF. Open the PDF and print it with Actual size selected, on A4 paper. Before the sheet leaves your hand, measure the calibration line, then measure the script from the outer edge of the first stroke to the point of the tail.",
+      "items": [
+        {
+          "title": "What the exported sheet should say",
+          "body": "The sheet carries the name in the chosen style, and the width written on the sheet in centimetres. In this example that is 14 cm. The calibration line runs along the bottom at 100 mm. If the sheet's written width and the printed ruler reading disagree, the mismatch is in the printer settings or the paper, not in the artwork."
+        },
+        {
+          "title": "What the two readings should be",
+          "body": "On a correctly printed A4 sheet, the calibration line reads 100 mm and the script measures 140 mm. A ruler that reads 100 mm on the line but 133 mm across the script means the print was scaled down somewhere that affected the page body. A line that reads 97 mm as well means the whole job was compressed. In either case, check the printer options before changing anything in the workbench."
+        },
+        {
+          "title": "Try the same width in another style",
+          "body": "Set the same 14 cm width in the heavy traditional face and the flowing script. The heavier face gets taller as the width is held fixed, while the script spreads the word longer and lower. That is the useful comparison for a tattoo stencil print size decision: the same measured width, two different heights on the skin."
+        }
+      ]
+    },
+    {
+      "id": "read-the-proof",
+      "title": "Read the proof the way a stencil maker reads it",
+      "body": "A printed stencil is read for several measurements at once, not only the overall width. Look at the overall width, the letter height, the gap where one repeated letter meets the next, the room a descending letter needs, and the width written on the sheet in centimetres. These are the same things your artist will look at when they place the design.",
+      "items": [
+        {
+          "title": "Overall width and letter height",
+          "body": "Measure the whole word end to end, then measure the height of a capital letter and a lowercase letter. With the width fixed, a heavier font grows taller. A name that measures 14 cm wide in a light script may rise 2 cm, while the same 14 cm in a heavy face may rise 3 cm. Both are correct at that width; they sit differently on a forearm."
+        },
+        {
+          "title": "The gap where a repeated letter meets the next",
+          "body": "In a name with two of the same letter side by side, check the space where one ends and the next starts. In script the pairs may join; in block capitals they stand apart. On the printed sheet, look at that join at the real size and decide whether it looks deliberate or accidental."
+        },
+        {
+          "title": "The room a descending letter needs",
+          "body": "Letters with tails that drop below the baseline, like a lowercase g or a swash on a script name, need vertical room. Measure from the baseline down to the lowest point of that letter. If the design is close to a wrist or an ankle, that descending room is part of the stencil, not decoration."
+        },
+        {
+          "title": "The width written on the sheet",
+          "body": "The sheet states the width in centimetres so you and your artist can read it without a ruler. When a proof is handed over, that written number is the reference. If you later want a smaller or larger piece, set a new width in the workbench and print fresh, because scaling the PDF on the printer is what breaks the calibration."
+        }
+      ]
+    },
+    {
+      "id": "mirror-for-transfer",
+      "title": "Mirror the lettering for transfer",
+      "body": "Use the workbench's mirror-for-transfer setting when you want a sheet that a stencil maker can reverse. The preview and the exported PDF mirror together, so what you see on screen is what lands on paper. Keep clear which sheet is which: the mirrored sheet is for transfer, the unmirrored sheet is for reading.",
+      "items": [
+        {
+          "title": "Which sheet to keep in hand",
+          "body": "The unmirrored sheet is the one whose lettering reads normally, left to right. That is the sheet to study, measure and show first. The mirrored sheet is a working tool for the transfer process, so label it or keep the two apart so nobody mistakes one for the other at the artist's bench."
+        },
+        {
+          "title": "The same measurements still apply",
+          "body": "Mirroring changes the direction of the letters, not the width or the calibration line. The printed tattoo stencil print size you set still reads on the ruler at 100 mm on the line and at your chosen width across the word. Check the sheet after mirroring with the same ruler."
+        }
+      ]
+    },
+    {
+      "id": "when-size-does-not-match",
+      "title": "When the printed size does not match",
+      "body": "Work through the cheap checks in order before you change the artwork. Check the printer's scaling setting, compare the paper size you loaded with the PDF's page size, and put the ruler back on the 100 mm line. Re-export the PDF only if those checks are clean and the width still reads wrong. If the calibration line is still off after a second print, get in touch through the [support page](/support/).",
+      "items": [
+        {
+          "title": "Printer scaling first",
+          "body": "Many print dialogs default to Fit to printable area, which quietly scales the whole page. Switch to Actual size or 100% and print again. This one setting accounts for most mismatches between the width you set and the ruler reading."
+        },
+        {
+          "title": "Paper size against the PDF page",
+          "body": "If the PDF was exported for A4 and the printer is loaded with Letter, the driver may fit the page and shrink the lettering. Match the loaded paper to the page your PDF was exported for, or change the paper choice in the workbench and export again."
+        },
+        {
+          "title": "Still off after a second print",
+          "body": "If the calibration line reads correctly but your lettering width does not, send both readings to support. If the calibration line itself is off after a second print with Actual size selected and matching paper, the printer is scaling the job before the line reaches the sheet. Support can help you read the settings before you re-export."
+        }
+      ]
+    },
+    {
+      "id": "bring-the-proof",
+      "title": "Bring the measured proof to the artist",
+      "body": "The point of a measured sheet is to hand your artist something they can use in a conversation. Bring the printed sheet with the calibration line and the lettering intact, the written width in centimetres, and the style name you chose. If your design is a date set as numerals, the [Roman numeral tattoo date formats](/roman-numeral-tattoo-date/) page gives you the format to set in the workbench first, then print at the width you want and check it the same way.",
+      "items": [
+        {
+          "title": "What to hand over",
+          "body": "A single unmirrored sheet with your words printed at the width you set, the calibration line still visible, the ruler readings you took, and a note of the style name. If the piece is a date set as numerals, say which order the groups are in."
+        },
+        {
+          "title": "What to say about the size",
+          "body": "Tell the artist the width you want on the skin and the reading you got on the ruler. If you measured 140 mm, say so. The tattoo stencil print size conversation is easier when both of you are looking at the same number on paper."
+        }
+      ]
+    },
+    {
+      "id": "metal-and-letter-paper",
+      "title": "Worked case: a 9 cm blackletter phrase on Letter paper",
+      "body": "A second pass shows how the tattoo stencil print size behaves when the paper and the lettering change together. Leave Emma behind and type Forever, pick the heavy traditional style, and set Print width to 9 cm. Choose Letter instead of A4. The workbench lays the phrase out between the outer edge of the F and the outer edge of the last r, so the width you typed is the full span of ink, not a line length that pauses at the margins.\n\nExport the sized PDF, open it, and print with Actual size or 100% selected. On the sheet, hold a ruler against the 100 mm calibration line first: it should read 100 mm. Then measure across the phrase. The tattoo stencil print size you asked for is confirmed when the ruler reads 9 cm from the outer edge of the first stroke to the outer edge of the last. If the calibration line is right and the phrase reads short or long, the PDF's own width is the thing to revisit, not the printer.\n\nThe same page is a quick limit check: Wordmark, the single long word, shows how a tight phrase handles spacing. If a letter crowds its neighbour at this width, widen the setting a little rather than accepting a stencil that will blur at the edges."
+    },
+    {
+      "id": "when-the-sheet-still-reads-wrong",
+      "title": "When the numbers still disagree after a second print",
+      "body": "Most mismatches end at the first ruler pass. If the 100 mm line is still off after you have checked the printer's scaling setting, matched the paper in the tray to the PDF's page size, and printed a second sheet at 100%, the printer itself is the remaining suspect. Then it is time to contact [support](/support/) with what you measured: the reading on the calibration line, the reading across the lettering, the paper you loaded, and the style you used. A calibration line that reads 100 mm while the lettering is off points somewhere else, and saying so saves a round trip.\n\nIf your artist asks for a size you did not plan, treat the tattoo stencil print size as a fresh setting rather than a note in the margin. Return to the workbench, type the new width, export again and print once more, so the sheet in your hand and the sheet in the studio agree. Printing the same file twice at different scales is how small errors become guesses."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I measure the on-screen preview instead of printing?",
+      "answer": "No. Screen pixels are not a reliable measurement of paper size. The calibration line and the ruler reading on the printed sheet are what confirm the size. The preview is for choosing the style and the words."
+    },
+    {
+      "question": "Does the calibration line change when I pick a different style or width?",
+      "answer": "No. The calibration line stays at 100 mm on the exported page regardless of the words, style or width you set. Only the lettering follows the width you enter."
+    },
+    {
+      "question": "What if my artist wants a different size?",
+      "answer": "Set the new width in the workbench, print at 100% and check the calibration line again. Do not scale the old PDF at the printer, because that moves the line away from 100 mm."
+    }
+  ]
+}

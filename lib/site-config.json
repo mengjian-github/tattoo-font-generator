@@ -203,6 +203,17 @@
       "navLabel": "Roman Numeral Dates",
       "lastModified": "2026-12-28",
       "canonical": "/roman-numeral-tattoo-date/"
+    },
+    {
+      "path": "/tattoo-stencil-print-size/",
+      "contentKey": "tattoo-stencil-print-size",
+      "role": "tool_variant",
+      "title": "Tattoo Stencil Print Size: Print Lettering at Real Size",
+      "description": "Tattoo stencil print size on paper: set a real width in cm, print at 100%, check the 100 mm calibration line, and hand your artist a measured proof.",
+      "index": true,
+      "navLabel": "Stencil print size",
+      "lastModified": "2027-01-01",
+      "canonical": "/tattoo-stencil-print-size/"
     }
   ],
   "nav": [
@@ -221,6 +232,10 @@
     {
       "label": "Roman Numeral Dates",
       "href": "/roman-numeral-tattoo-date/"
+    },
+    {
+      "label": "Stencil print size",
+      "href": "/tattoo-stencil-print-size/"
     }
   ],
   "navGroups": [],
@@ -1311,6 +1326,10 @@
         {
           "label": "Roman Numeral Dates",
           "href": "/roman-numeral-tattoo-date/"
+        },
+        {
+          "label": "Stencil print size",
+          "href": "/tattoo-stencil-print-size/"
         },
         {
           "label": "Contact",
