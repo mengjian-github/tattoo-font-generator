@@ -29,6 +29,10 @@
 // gives them). The button links /api/pay/checkout only, rel="nofollow" (a crawler that follows it opens a real
 // checkout). There is no slot for counts, reviews or deadlines.
 //
+// OfferCard may also carry one reproducible free-vs-paid example (every word a prop): the free path the visitor can
+// repeat right now beside what paying unlocks, shown between the value bullets and the button, so value and proof come
+// before the price.
+//
 // Funnel and experiment marks (selling funnel contract): each card carries data-shipsite-paywall with
 // data-shipsite-moment, data-shipsite-offer and, when given, data-shipsite-variant; its button carries
 // data-shipsite-cta with the same tags, data-shipsite-checkout and data-product. With `experiment` the card also carries
@@ -238,10 +242,13 @@ export type OfferCardProps = Marks & {
   bullets: readonly string[];
   /** The free path that still works (one secondary line). */
   workaround?: string | null;
+  /** One reproducible free/paid contrast the visitor can repeat themselves (e.g. the free sample name beside the paid
+   *  high-resolution, multi-format export). All words come from the caller; without it nothing renders. */
+  example?: { freeLabel: string; freeText: string; paidLabel: string; paidText: string } | null;
   headingLevel?: HeadingLevel;
 };
 
-export function OfferCard({ moment = "result", offer: source, title, bullets, workaround, headingLevel = 3, ...marks }: OfferCardProps) {
+export function OfferCard({ moment = "result", offer: source, title, bullets, workaround, example, headingLevel = 3, ...marks }: OfferCardProps) {
   const offer = checkoutOffer(source);
   const mine = useMomentSlot(moment, marks.experiment, !!offer && !!title?.trim());
   const titleId = useTitleId();
@@ -251,6 +258,18 @@ export function OfferCard({ moment = "result", offer: source, title, bullets, wo
     <section aria-labelledby={titleId} {...cardMarks(moment, offer, marks)} style={look.card}>
       <Title level={headingLevel} id={titleId}>{title}</Title>
       {shown.length ? <ul style={look.list}>{shown.map((line) => <li key={line}>{line}</li>)}</ul> : null}
+      {example && [example.freeLabel, example.freeText, example.paidLabel, example.paidText].every((line) => typeof line === "string" && line.trim()) ? (
+        <dl style={look.facts} data-shipsite-example="free-vs-paid">
+          <div style={look.fact}>
+            <dt style={look.factName}>{example.freeLabel}</dt>
+            <dd style={look.factValue}>{example.freeText}</dd>
+          </div>
+          <div style={look.fact}>
+            <dt style={look.factName}>{example.paidLabel}</dt>
+            <dd style={look.factValue}>{example.paidText}</dd>
+          </div>
+        </dl>
+      ) : null}
       <Checkout moment={moment} offer={offer} marks={marks} />
       {workaround?.trim() ? <p style={look.aside}>{workaround}</p> : null}
     </section>
