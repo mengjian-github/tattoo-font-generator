@@ -10,6 +10,26 @@ import { track } from "@/lib/shipsite-events";
 
 type State = "idle" | "working" | "success" | "error";
 
+// Funnel step "used the tool": reported once per visitor on the first
+// successful lettering run. The flag lives in localStorage; without storage
+// the module-level marker still prevents double reports in this page load.
+// The payload carries no lettering input; the event pipeline (track) attaches
+// the attempt_id itself because the name starts with task_.
+const USED_TOOL_KEY = "shipsite_used_tool";
+let usedToolSent = false;
+function trackUsedToolOnce() {
+  if (usedToolSent) return;
+  try {
+    if (typeof localStorage !== "undefined" && localStorage.getItem(USED_TOOL_KEY)) {
+      usedToolSent = true;
+      return;
+    }
+    localStorage.setItem(USED_TOOL_KEY, "1");
+  } catch { /* storage unavailable: module marker still limits to once per load */ }
+  usedToolSent = true;
+  track("task_used_tool", {});
+}
+
 import {capabilityRunners} from "@/lib/capabilities";
 export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
   const [text, setText] = useState("");
@@ -79,6 +99,7 @@ export default function TattooWorkbench({ s: t }: { s: UiStrings }) {
       const error = verdicts.some((line) => line.includes(t.statusExportError));
       setState(error ? "error" : "success");
       setStatus(error ? t.statusExportError : cards.every((c)=>c.svg && !c.missing.length) ? t.statusReady : t.glyphFallback);
+      if (!error) trackUsedToolOnce();
     } catch {
       if (active.current !== current) return;
       setResults([]);
